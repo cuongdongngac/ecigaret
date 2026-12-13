@@ -12,18 +12,18 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'VPHA · Hồ sơ Dự án',
     nav: [
-      { text: 'Trình bày 5 phút', link: '/trinh-bay-nhanh' },
+      { text: 'Tóm tắt trọng tâm', link: '/trinh-bay-nhanh' },
       { text: 'Thuyết minh', link: '/thuyet-minh/tom-tat' },
       { text: 'Dự toán (120k)', link: '/du-toan/tong-quan' },
-      { text: 'Nhân sự & Việc', link: '/nhan-su/nhiem-vu' },
+      { text: 'Nhân sự & Nhiệm vụ', link: '/nhan-su/nhiem-vu' },
       { text: 'Tiến độ 18T', link: '/tien-do' },
     ],
     sidebar: [
       {
-        text: 'Họp & Trình bày nhanh',
+        text: 'Tổng quan & Tra cứu nhanh',
         items: [
-          { text: 'Tổng quan điều hành', link: '/' },
-          { text: 'Tóm tắt trình bày 5 phút & Q&A', link: '/trinh-bay-nhanh' },
+          { text: 'Tổng quan dự án', link: '/' },
+          { text: 'Tóm tắt trọng tâm', link: '/trinh-bay-nhanh' },
           { text: 'Tiến độ & 14 mốc theo tháng', link: '/tien-do' },
         ]
       },
@@ -43,7 +43,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'Tổng hợp, Biểu đồ & Giả định', link: '/du-toan/tong-quan' },
-          { text: 'Tra cứu Dự toán chi tiết theo quý', link: '/du-toan/chi-tiet' },
+          { text: 'Dự toán chi tiết theo quý', link: '/du-toan/chi-tiet' },
           { text: 'Kế hoạch Giải ngân 4 đợt', link: '/du-toan/giai-ngan' },
         ]
       },
@@ -52,8 +52,8 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'Danh sách 10 vị trí nhân sự', link: '/nhan-su/tong-quan' },
-          { text: 'Mô tả công việc (10 JD song ngữ)', link: '/nhan-su/mo-ta-cong-viec' },
-          { text: 'Ma trận 28 Nhiệm vụ (Lọc vai trò)', link: '/nhan-su/nhiem-vu' },
+          { text: 'Mô tả công việc (10 vị trí)', link: '/nhan-su/mo-ta-cong-viec' },
+          { text: 'Ma trận 28 Nhiệm vụ', link: '/nhan-su/nhiem-vu' },
         ]
       }
     ],
@@ -62,7 +62,7 @@ export default defineConfig({
       options: {
         translations: {
           button: {
-            buttonText: 'Tìm nhanh (NAS, Q1, LPR...)',
+            buttonText: 'Tìm nhanh (NAS, Q1, CME...)',
             buttonAriaLabel: 'Tìm kiếm trong hồ sơ'
           },
           modal: {
@@ -89,7 +89,7 @@ export default defineConfig({
     sidebarMenuLabel: 'Danh mục',
     returnToTopLabel: 'Lên đầu trang',
     footer: {
-      message: 'Hội Y tế Công cộng Việt Nam (VPHA) · Hồ sơ đề xuất tài trợ (Bản tiếng Việt 26/10/2026)',
+      message: 'Hội Y tế Công cộng Việt Nam (VPHA) · Hồ sơ đề xuất tài trợ (Bản tiếng Việt – 26/10/2026)',
       copyright: 'Tổng ngân sách: 120.000 USD · Thời gian: 04/2027 – 09/2028 (18 tháng)'
     }
   }

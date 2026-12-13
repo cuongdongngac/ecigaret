@@ -1,10 +1,10 @@
 ---
-title: Tra cứu Dự toán chi tiết theo quý
+title: Dự toán chi tiết theo quý
 aside: false
 ---
 
 # Dự toán chi tiết & Phân bổ theo 6 quý
 
-Sử dụng ô tìm kiếm hoặc bộ lọc nhóm (`A–J`), bộ lọc quý (`Q1–Q6`) bên dưới để trả lời nhanh mọi câu hỏi về chi phí trong cuộc họp (ví dụ gõ `NAS`, `LMS`, `Apify`, `Hội thảo`, `CME`, `Đồng Tháp`).
+Lọc theo nhóm mục chi (`A–J`), theo quý (`Q1–Q6`), tìm kiếm hạng mục hoặc chuyển đổi đơn vị hiển thị **USD ↔ Triệu VNĐ** (tỷ giá giả định 26.000 đ/USD).
 
 <BudgetExplorer />

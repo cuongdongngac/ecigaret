@@ -6,7 +6,6 @@ const query = ref('')
 const roleFilter = ref('ALL')
 const roleMode = ref('ANY') // 'ANY' | 'LEAD'
 const catFilter = ref('ALL')
-const lang = ref('VI')
 
 const roles = [
   { code: 'PL', name: 'Trưởng dự án' },
@@ -34,6 +33,10 @@ function hasRoleCode(str, code) {
   return re.test(str || '')
 }
 
+function cleanSupport(s) {
+  return (s || '').replace(/\(duyệt\/approve\)/gi, '(duyệt)').trim()
+}
+
 const filteredTasks = computed(() => {
   const q = query.value.trim().toLowerCase()
   return doc3.tasks.filter(t => {
@@ -46,7 +49,6 @@ const filteredTasks = computed(() => {
     const matchQ = !q ||
       t.code.toLowerCase().includes(q) ||
       t.task_vi.toLowerCase().includes(q) ||
-      t.task_en.toLowerCase().includes(q) ||
       t.output_vi.toLowerCase().includes(q) ||
       t.timing_vi.toLowerCase().includes(q)
     return matchCat && matchRole && matchQ
@@ -63,14 +65,10 @@ const filteredTasks = computed(() => {
           <option value="ALL">Tất cả nhóm mục tiêu</option>
           <option v-for="c in categories" :key="c" :value="c">{{ c }}</option>
         </select>
-        <div class="vpha-pill-row">
-          <button class="vpha-pill" :class="{ active: lang === 'VI' }" @click="lang = 'VI'">Tiếng Việt</button>
-          <button class="vpha-pill" :class="{ active: lang === 'BI' }" @click="lang = 'BI'">Song ngữ</button>
-        </div>
       </div>
 
       <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
-        <span style="font-size:12.5px; font-weight:700; color:var(--vp-c-text-2);">Lọc theo vai trò:</span>
+        <span style="font-size:12.5px; font-weight:700; color:var(--vp-c-text-2);">Lọc theo vị trí:</span>
         <div class="vpha-pill-row">
           <button class="vpha-pill" :class="{ active: roleFilter === 'ALL' }" @click="roleFilter = 'ALL'">Tất cả</button>
           <button v-for="r in roles" :key="r.code" class="vpha-pill"
@@ -81,14 +79,14 @@ const filteredTasks = computed(() => {
       </div>
 
       <div v-if="roleFilter !== 'ALL'" style="display:flex; gap:10px; align-items:center; font-size:13px;">
-        <span>Chế độ lọc vai trò <strong>{{ roleFilter }}</strong>:</span>
+        <span>Chế độ lọc <strong>{{ roleFilter }}</strong>:</span>
         <button class="vpha-pill" :class="{ active: roleMode === 'ANY' }" @click="roleMode = 'ANY'">Chủ trì + Phối hợp</button>
         <button class="vpha-pill" :class="{ active: roleMode === 'LEAD' }" @click="roleMode = 'LEAD'">Chỉ việc Chủ trì</button>
       </div>
     </div>
 
     <div style="margin-bottom:10px; font-size:13.5px;">
-      Đang hiển thị <strong>{{ filteredTasks.length }}</strong> / {{ doc3.tasks.length }} nhiệm vụ dự án.
+      Hiển thị <strong>{{ filteredTasks.length }}</strong> / {{ doc3.tasks.length }} nhiệm vụ dự án.
     </div>
 
     <div class="vpha-table-wrap">
@@ -106,27 +104,15 @@ const filteredTasks = computed(() => {
         <tbody>
           <template v-for="(t, idx) in filteredTasks" :key="t.code">
             <tr v-if="idx === 0 || filteredTasks[idx - 1].category_vi !== t.category_vi" class="group-row">
-              <td colspan="6">
-                {{ t.category_vi }}
-                <span v-if="lang === 'BI'" class="vpha-en" style="margin-left:8px; font-weight:400;">{{ t.category_en }}</span>
-              </td>
+              <td colspan="6">{{ t.category_vi }}</td>
             </tr>
             <tr>
               <td class="vpha-center"><strong>{{ t.code }}</strong></td>
-              <td>
-                <div>{{ t.task_vi }}</div>
-                <div v-if="lang === 'BI'" class="vpha-en">{{ t.task_en }}</div>
-              </td>
-              <td>
-                <div>{{ t.output_vi }}</div>
-                <div v-if="lang === 'BI'" class="vpha-en">{{ t.output_en }}</div>
-              </td>
-              <td style="white-space:nowrap;">
-                <strong>{{ t.timing_vi }}</strong>
-                <div v-if="lang === 'BI'" class="vpha-en">{{ t.timing_en }}</div>
-              </td>
+              <td>{{ t.task_vi }}</td>
+              <td>{{ t.output_vi }}</td>
+              <td style="white-space:nowrap;"><strong>{{ t.timing_vi }}</strong></td>
               <td class="vpha-center"><span class="vpha-badge">{{ t.lead }}</span></td>
-              <td style="font-size:12.5px;">{{ t.support }}</td>
+              <td style="font-size:12.5px;">{{ cleanSupport(t.support) }}</td>
             </tr>
           </template>
         </tbody>

@@ -5,6 +5,6 @@ aside: false
 
 # Mô tả công việc từng vị trí (2.1 – 2.10)
 
-Chọn nhanh một vị trí trên thanh nút bấm để trình chiếu gọn khi trao đổi, hoặc bật **Song ngữ / English** khi làm việc với nhà tài trợ CTFK.
+Chọn từng vị trí bên dưới hoặc chọn **Tất cả** để xem đầy đủ nhiệm vụ, thời lượng, kinh phí, sản phẩm chính và yêu cầu của từng vị trí.
 
 <JobDescriptions />
