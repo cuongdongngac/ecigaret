@@ -1,0 +1,1484 @@
+{
+  "fx_rate": 26000,
+  "total_usd": 120000,
+  "total_vnd_m": 3120,
+  "direct_usd": 118140,
+  "contingency_usd": 1860,
+  "quarterly_totals": [
+    20400,
+    16906,
+    16153,
+    18845,
+    19911,
+    27784
+  ],
+  "quarterly_shares": [
+    17.0,
+    14.1,
+    13.5,
+    15.7,
+    16.6,
+    23.2
+  ],
+  "params": [
+    {
+      "name": "Mức trần kinh phí (USD)",
+      "value": 120000.0,
+      "note": "Mức tài trợ dự kiến"
+    },
+    {
+      "name": "Tỷ giá (VND/USD)",
+      "value": 26000.0,
+      "note": "Giả định; cập nhật khi nộp hồ sơ"
+    },
+    {
+      "name": "Chi phí gián tiếp (% chi phí trực tiếp)",
+      "value": 0.0,
+      "note": "Không tính; chi phí văn phòng đã đưa vào chi phí trực tiếp"
+    },
+    {
+      "name": "Dự phòng (% chi phí trực tiếp) – cân đối theo mức trần",
+      "value": 0.015744032503809,
+      "note": "Tính để tổng đúng bằng 120.000 USD"
+    },
+    {
+      "name": "Giữ lại đến khi nghiệm thu cuối (% tổng)",
+      "value": 0.1,
+      "note": "Giả định cho đợt giải ngân cuối"
+    }
+  ],
+  "groups": [
+    {
+      "code": "A",
+      "name": "Nhân sự dự án – nhóm dự án trung ương",
+      "total": 26690,
+      "quarters": [
+        4829,
+        4829,
+        4258,
+        4258,
+        4258,
+        4258
+      ],
+      "items": [
+        {
+          "code": "A.1",
+          "name": "Trưởng dự án kiêm quản lý dự án – GS.TS. Lê Vũ Anh (khoảng 67%)",
+          "unit": "tháng-người",
+          "qty": 12.0,
+          "unit_price": 900,
+          "total": 10800,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            1800,
+            1800,
+            1800,
+            1800,
+            1800,
+            1800
+          ],
+          "note": "12 tháng-người trong 18 tháng (khoảng 67%); bao gồm quản lý dự án hằng ngày (không có vị trí quản lý dự án riêng)"
+        },
+        {
+          "code": "A.2",
+          "name": "Trưởng nhóm IT / kỹ sư dữ liệu – Phạm Việt Cường (khoảng 56%)",
+          "unit": "tháng-người",
+          "qty": 10.0,
+          "unit_price": 800,
+          "total": 8000,
+          "pcts": [
+            21,
+            21,
+            14,
+            14,
+            14,
+            14
+          ],
+          "quarters": [
+            1714,
+            1714,
+            1143,
+            1143,
+            1143,
+            1143
+          ],
+          "note": "10 tháng-người trong 18 tháng (khoảng 56%); cao hơn ở tháng 1–6 khi xây dựng hệ thống"
+        },
+        {
+          "code": "A.3",
+          "name": "IT dự phòng (20%)",
+          "unit": "tháng-người",
+          "qty": 3.6,
+          "unit_price": 500,
+          "total": 1800,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ],
+          "note": "18 tháng × 20%"
+        },
+        {
+          "code": "A.4",
+          "name": "Chuyên viên phân tích dữ liệu / thống kê (khoảng 39%)",
+          "unit": "tháng-người",
+          "qty": 7.0,
+          "unit_price": 600,
+          "total": 4200,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            700,
+            700,
+            700,
+            700,
+            700,
+            700
+          ],
+          "note": "7 tháng-người trong 18 tháng (khoảng 39%); bao gồm so sánh hai tỉnh"
+        },
+        {
+          "code": "A.5",
+          "name": "Trợ lý kế toán và hành chính – kế toán VPHA kiêm nhiệm (30%)",
+          "unit": "tháng-người",
+          "qty": 5.4,
+          "unit_price": 350,
+          "total": 1890,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ],
+          "note": "5,4 tháng-người = 30% × 18 tháng; quản lý tài chính, mua sắm, hợp đồng, báo cáo tài chính; hỗ trợ Trưởng dự án quản lý dự án hằng ngày"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Nhân sự dự án – nhóm tỉnh",
+      "total": 29700,
+      "quarters": [
+        3150,
+        5310,
+        5310,
+        5310,
+        5310,
+        5310
+      ],
+      "items": [
+        {
+          "code": "B.1",
+          "name": "Nghiên cứu viên chính địa phương – Hưng Yên (địa bàn CĐYT Thái Bình)",
+          "unit": "tháng-người",
+          "qty": 9.0,
+          "unit_price": 750,
+          "total": 6750,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            1125,
+            1125,
+            1125,
+            1125,
+            1125,
+            1125
+          ],
+          "note": "Nghiên cứu viên tại địa phương; giám sát nhóm trường và nhóm xã"
+        },
+        {
+          "code": "B.2",
+          "name": "Nghiên cứu viên chính địa phương – Đồng Tháp",
+          "unit": "tháng-người",
+          "qty": 9.0,
+          "unit_price": 750,
+          "total": 6750,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            1125,
+            1125,
+            1125,
+            1125,
+            1125,
+            1125
+          ],
+          "note": "Nghiên cứu viên tại địa phương; giám sát nhóm trường và nhóm xã"
+        },
+        {
+          "code": "B.3",
+          "name": "Phụ trách Truyền thông và Đào tạo cấp tỉnh – Hiệu trưởng 2 trường: TS. Nguyễn Thu Dung (Thái Bình) và BSCKII Nguyễn Tấn Hưng (Đồng Tháp) (mỗi người khoảng 25%)",
+          "unit": "tháng-người",
+          "qty": 9.0,
+          "unit_price": 600,
+          "total": 5400,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            900,
+            900,
+            900,
+            900,
+            900,
+            900
+          ],
+          "note": "2 người × 4,5 tháng-người (khoảng 25% × 18 tháng); chủ trì truyền thông và đào tạo tại địa phương cùng cán bộ truyền thông của trường"
+        },
+        {
+          "code": "B.4",
+          "name": "Nhóm trường – CĐYT Thái Bình (1 giảng viên chính + 1 cán bộ truyền thông + 1 nhân viên hỗ trợ)",
+          "unit": "tháng-người",
+          "qty": 36.0,
+          "unit_price": 150,
+          "total": 5400,
+          "pcts": [
+            0,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "quarters": [
+            0,
+            1080,
+            1080,
+            1080,
+            1080,
+            1080
+          ],
+          "note": "3 người × 12 tháng; làm việc độc lập, họp liên tịch với Sở Y tế và VPHA"
+        },
+        {
+          "code": "B.5",
+          "name": "Nhóm trường – CĐYT Đồng Tháp (1 giảng viên chính + 1 cán bộ truyền thông + 1 nhân viên hỗ trợ)",
+          "unit": "tháng-người",
+          "qty": 36.0,
+          "unit_price": 150,
+          "total": 5400,
+          "pcts": [
+            0,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "quarters": [
+            0,
+            1080,
+            1080,
+            1080,
+            1080,
+            1080
+          ],
+          "note": "3 người × 12 tháng"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Phụ cấp sinh viên và nhóm xã",
+      "total": 10100,
+      "quarters": [
+        0,
+        2200,
+        2500,
+        1900,
+        1900,
+        1600
+      ],
+      "items": [
+        {
+          "code": "C.1",
+          "name": "Thành viên nòng cốt CLB – hỗ trợ theo chất lượng (20 thành viên, khoảng 22 USD/tháng × 18 tháng)",
+          "unit": "người",
+          "qty": 20.0,
+          "unit_price": 400,
+          "total": 8000,
+          "pcts": [
+            0,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "quarters": [
+            0,
+            1600,
+            1600,
+            1600,
+            1600,
+            1600
+          ],
+          "note": "10 thành viên mỗi trường; chi theo chất lượng đề xuất, không theo số lượng"
+        },
+        {
+          "code": "C.2",
+          "name": "Thưởng TOT cho thành viên nòng cốt (15–20 giảng viên nguồn)",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 1200,
+          "total": 1200,
+          "pcts": [
+            0,
+            50,
+            50,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            0,
+            600,
+            600,
+            0,
+            0,
+            0
+          ],
+          "note": "Thành viên nòng cốt trở thành giảng viên cho bạn đồng lứa"
+        },
+        {
+          "code": "C.3",
+          "name": "Phụ cấp nhóm xã (mỗi xã 1 bác sĩ, 1 điều dưỡng, 1 nhân viên y tế thôn bản)",
+          "unit": "người",
+          "qty": 6.0,
+          "unit_price": 150,
+          "total": 900,
+          "pcts": [
+            0,
+            0,
+            33,
+            33,
+            33,
+            0
+          ],
+          "quarters": [
+            0,
+            0,
+            300,
+            300,
+            300,
+            0
+          ],
+          "note": "3 người × 2 xã"
+        }
+      ]
+    },
+    {
+      "code": "D",
+      "name": "Thiết bị và LMS",
+      "total": 5800,
+      "quarters": [
+        4300,
+        1500,
+        0,
+        0,
+        0,
+        0
+      ],
+      "items": [
+        {
+          "code": "D.1",
+          "name": "Bộ lưu trữ NAS dữ liệu tuân thủ và đào tạo (Synology DS923+ 4 khay, 4×8TB IronWolf RAID1, UPS 1500VA, ổ HDD sao lưu bổ sung, nâng RAM lên 16GB)",
+          "unit": "bộ",
+          "qty": 1.0,
+          "unit_price": 2800,
+          "total": 2800,
+          "pcts": [
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            2800,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": "Tuân thủ Nghị định 13/2023; lưu trữ lâu dài; phòng thực hành ảo; lưu trữ LMS và video đào tạo"
+        },
+        {
+          "code": "D.2",
+          "name": "LMS – công cụ video AI (thuê bao và tín dụng video/avatar AI và giọng đọc tiếng Việt)",
+          "unit": "tháng",
+          "qty": 12.0,
+          "unit_price": 100,
+          "total": 1200,
+          "pcts": [
+            50,
+            50,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            600,
+            600,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": "Dùng để làm bài giảng và tình huống mô phỏng khó quay thực tế"
+        },
+        {
+          "code": "D.3",
+          "name": "LMS – viết kịch bản và biên tập bài giảng video hỗ trợ AI cùng giảng viên hai trường (khoảng 8 bài, gồm các tình huống)",
+          "unit": "bài",
+          "qty": 8.0,
+          "unit_price": 175,
+          "total": 1400,
+          "pcts": [
+            50,
+            50,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            700,
+            700,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": "Giảng viên hai trường duyệt kịch bản và xuất hiện trong phần giới thiệu ngắn"
+        },
+        {
+          "code": "D.4",
+          "name": "LMS – nội dung tương tác H5P (video tương tác, câu hỏi, tình huống)",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 400,
+          "total": 400,
+          "pcts": [
+            50,
+            50,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            200,
+            200,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": "Định dạng mở (H5P) để các trường khác dùng lại module"
+        }
+      ]
+    },
+    {
+      "code": "E",
+      "name": "Vận hành IT (dịch vụ đám mây và đường truyền internet)",
+      "total": 3090,
+      "quarters": [
+        765,
+        465,
+        465,
+        465,
+        465,
+        465
+      ],
+      "items": [
+        {
+          "code": "E.1",
+          "name": "Supabase Pro (cơ sở dữ liệu trung tâm, máy chủ Singapore)",
+          "unit": "tháng",
+          "qty": 18.0,
+          "unit_price": 25,
+          "total": 450,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            75,
+            75,
+            75,
+            75,
+            75,
+            75
+          ],
+          "note": ""
+        },
+        {
+          "code": "E.2",
+          "name": "Vercel Pro (dashboard)",
+          "unit": "tháng",
+          "qty": 18.0,
+          "unit_price": 20,
+          "total": 360,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "note": ""
+        },
+        {
+          "code": "E.3",
+          "name": "Thu thập dữ liệu Apify (TikTok, Facebook, kênh Zalo/Telegram công khai)",
+          "unit": "tháng",
+          "qty": 18.0,
+          "unit_price": 70,
+          "total": 1260,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            210,
+            210,
+            210,
+            210,
+            210,
+            210
+          ],
+          "note": "Trần tối đa 70 USD/tháng"
+        },
+        {
+          "code": "E.4",
+          "name": "Tên miền, SSL và VPN truy cập NAS an toàn",
+          "unit": "trọn gói",
+          "qty": 1.0,
+          "unit_price": 300,
+          "total": 300,
+          "pcts": [
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "code": "E.5",
+          "name": "Đường truyền cáp quang (FTTH) doanh nghiệp có IP tĩnh (lưu trữ LMS và video đào tạo trên NAS)",
+          "unit": "tháng",
+          "qty": 18.0,
+          "unit_price": 40,
+          "total": 720,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            120,
+            120,
+            120,
+            120,
+            120,
+            120
+          ],
+          "note": "Ước tính; xác nhận theo báo giá nhà cung cấp"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Đào tạo và hội thảo",
+      "total": 9500,
+      "quarters": [
+        4000,
+        0,
+        800,
+        1950,
+        2750,
+        0
+      ],
+      "items": [
+        {
+          "code": "F.1",
+          "name": "Ra mắt Câu lạc bộ Phòng chống tác hại thuốc lá (quyết định, điều lệ, ra mắt cùng Sở Y tế)",
+          "unit": "CLB",
+          "qty": 2.0,
+          "unit_price": 800,
+          "total": 1600,
+          "pcts": [
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            1600,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "code": "F.2",
+          "name": "Đào tạo TOT và hiệu chuẩn (2 ngày, bộ mô phỏng 50 mục)",
+          "unit": "khóa",
+          "qty": 2.0,
+          "unit_price": 1200,
+          "total": 2400,
+          "pcts": [
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "quarters": [
+            2400,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": "Mỗi trường 1 khóa"
+        },
+        {
+          "code": "F.3",
+          "name": "Các đợt tập huấn lại cho sinh viên (200–300 sinh viên)",
+          "unit": "đợt",
+          "qty": 4.0,
+          "unit_price": 600,
+          "total": 2400,
+          "pcts": [
+            0,
+            0,
+            0,
+            50,
+            50,
+            0
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            1200,
+            1200,
+            0
+          ],
+          "note": "2 đợt × 2 trường"
+        },
+        {
+          "code": "F.4",
+          "name": "Hồ sơ và thẩm định CME",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 1500,
+          "total": 1500,
+          "pcts": [
+            0,
+            0,
+            0,
+            50,
+            50,
+            0
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            750,
+            750,
+            0
+          ],
+          "note": "Hội đồng trường, Cục Phòng bệnh, Cục KHCN&ĐT"
+        },
+        {
+          "code": "F.5",
+          "name": "Khảo sát ẩn danh nhỏ tại 2 trường",
+          "unit": "khảo sát",
+          "qty": 2.0,
+          "unit_price": 800,
+          "total": 1600,
+          "pcts": [
+            0,
+            0,
+            50,
+            0,
+            50,
+            0
+          ],
+          "quarters": [
+            0,
+            0,
+            800,
+            0,
+            800,
+            0
+          ],
+          "note": "Sau khi được hội đồng đạo đức chấp thuận"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Thí điểm tại xã ('Xã không khói thuốc')",
+      "total": 3800,
+      "quarters": [
+        0,
+        0,
+        1150,
+        1150,
+        750,
+        750
+      ],
+      "items": [
+        {
+          "code": "G.1",
+          "name": "Hoạt động thí điểm tại xã (MOU, chia sẻ dữ liệu hằng tháng, tập huấn, bản đồ hộ cam kết, kế hoạch hành động)",
+          "unit": "xã",
+          "qty": 2.0,
+          "unit_price": 1500,
+          "total": 3000,
+          "pcts": [
+            0,
+            0,
+            25,
+            25,
+            25,
+            25
+          ],
+          "quarters": [
+            0,
+            0,
+            750,
+            750,
+            750,
+            750
+          ],
+          "note": "Mỗi tỉnh 1 xã lớn (mỗi xã = 2–3 xã cũ)"
+        },
+        {
+          "code": "G.2",
+          "name": "Tài liệu IEC cho 2 Trạm Y tế xã (băng rôn, áp phích 'Xã không khói thuốc')",
+          "unit": "xã",
+          "qty": 2.0,
+          "unit_price": 400,
+          "total": 800,
+          "pcts": [
+            0,
+            0,
+            50,
+            50,
+            0,
+            0
+          ],
+          "quarters": [
+            0,
+            0,
+            400,
+            400,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "code": "H",
+      "name": "Truyền thông, chính sách và họp liên tịch",
+      "total": 20520,
+      "quarters": [
+        2000,
+        1300,
+        480,
+        1780,
+        3230,
+        11730
+      ],
+      "items": [
+        {
+          "code": "H.1",
+          "name": "Các vòng phân tích (tháng 6, 10, 14, 18), gồm so sánh hai tỉnh",
+          "unit": "vòng",
+          "qty": 4.0,
+          "unit_price": 500,
+          "total": 2000,
+          "pcts": [
+            0,
+            25,
+            0,
+            25,
+            25,
+            25
+          ],
+          "quarters": [
+            0,
+            500,
+            0,
+            500,
+            500,
+            500
+          ],
+          "note": ""
+        },
+        {
+          "code": "H.2",
+          "name": "Bản tin tháng từ tháng 7 (12 bản) và cảnh báo sớm gửi Cục Phòng bệnh khi cần (khoảng 4)",
+          "unit": "bản tin",
+          "qty": 16.0,
+          "unit_price": 120,
+          "total": 1920,
+          "pcts": [
+            0,
+            0,
+            25,
+            25,
+            25,
+            25
+          ],
+          "quarters": [
+            0,
+            0,
+            480,
+            480,
+            480,
+            480
+          ],
+          "note": "12 bản tin tháng + khoảng 4 cảnh báo"
+        },
+        {
+          "code": "H.3",
+          "name": "Câu chuyện tuân thủ (10), tóm tắt chính sách (2), bộ công cụ mã nguồn mở",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 4500,
+          "total": 4500,
+          "pcts": [
+            0,
+            0,
+            0,
+            0,
+            50,
+            50
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            0,
+            2250,
+            2250
+          ],
+          "note": ""
+        },
+        {
+          "code": "H.4",
+          "name": "Hội thảo quốc gia nửa ngày tại Hà Nội (trình diễn trực tiếp, khoảng 60 đại biểu)",
+          "unit": "hội thảo",
+          "qty": 1.0,
+          "unit_price": 5500,
+          "total": 5500,
+          "pcts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5500
+          ],
+          "note": "Chỉ buổi sáng, kết thúc trước 12:00; hội trường, tài liệu và đi lại của đại biểu từ 2 tỉnh"
+        },
+        {
+          "code": "H.5",
+          "name": "Họp báo (cùng buổi sáng, sau hội thảo)",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 1000,
+          "total": 1000,
+          "pcts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1000
+          ],
+          "note": ""
+        },
+        {
+          "code": "H.6",
+          "name": "Họp liên tịch (6 cuộc): khởi động tại Hà Nội 2.000 USD + 4 cuộc họp tại tỉnh vào tháng 6 và 12 (mỗi cuộc 400 USD) + họp tổng kết tại một tỉnh vào tháng 18 2.000 USD",
+          "unit": "gói",
+          "qty": 1.0,
+          "unit_price": 5600,
+          "total": 5600,
+          "pcts": [
+            36,
+            14,
+            0,
+            14,
+            0,
+            36
+          ],
+          "quarters": [
+            2000,
+            800,
+            0,
+            800,
+            0,
+            2000
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "code": "I",
+      "name": "Đi lại",
+      "total": 4400,
+      "quarters": [
+        800,
+        800,
+        700,
+        700,
+        700,
+        700
+      ],
+      "items": [
+        {
+          "code": "I.1",
+          "name": "Chuyến công tác của nhóm trung ương đến 2 tỉnh, gồm chuyến xuống tỉnh hai tuần sau họp khởi động",
+          "unit": "chuyến",
+          "qty": 8.0,
+          "unit_price": 400,
+          "total": 3200,
+          "pcts": [
+            25,
+            25,
+            13,
+            13,
+            13,
+            13
+          ],
+          "quarters": [
+            800,
+            800,
+            400,
+            400,
+            400,
+            400
+          ],
+          "note": ""
+        },
+        {
+          "code": "I.2",
+          "name": "Chuyến công tác đến 2 xã thí điểm (MOU, tập huấn, theo dõi)",
+          "unit": "chuyến",
+          "qty": 6.0,
+          "unit_price": 200,
+          "total": 1200,
+          "pcts": [
+            0,
+            0,
+            25,
+            25,
+            25,
+            25
+          ],
+          "quarters": [
+            0,
+            0,
+            300,
+            300,
+            300,
+            300
+          ],
+          "note": "3 chuyến mỗi xã"
+        }
+      ]
+    },
+    {
+      "code": "J",
+      "name": "Chi phí trực tiếp khác",
+      "total": 4540,
+      "quarters": [
+        240,
+        240,
+        240,
+        1040,
+        240,
+        2540
+      ],
+      "items": [
+        {
+          "code": "J.1",
+          "name": "Đánh giá chất lượng dữ liệu độc lập do chuyên gia bên ngoài thực hiện (giữa kỳ và cuối kỳ)",
+          "unit": "lượt",
+          "qty": 2.0,
+          "unit_price": 800,
+          "total": 1600,
+          "pcts": [
+            0,
+            0,
+            0,
+            50,
+            0,
+            50
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            800,
+            0,
+            800
+          ],
+          "note": ""
+        },
+        {
+          "code": "J.2",
+          "name": "Văn phòng phẩm, in ấn và liên lạc",
+          "unit": "tháng",
+          "qty": 18.0,
+          "unit_price": 80,
+          "total": 1440,
+          "pcts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "quarters": [
+            240,
+            240,
+            240,
+            240,
+            240,
+            240
+          ],
+          "note": ""
+        },
+        {
+          "code": "J.3",
+          "name": "Kiểm toán tài chính độc lập của dự án (cuối dự án)",
+          "unit": "lượt",
+          "qty": 1.0,
+          "unit_price": 1500,
+          "total": 1500,
+          "pcts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100
+          ],
+          "quarters": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1500
+          ],
+          "note": "Thực hiện sau tháng 18 bởi công ty kiểm toán độc lập"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "code": "A",
+      "name": "Nhân sự dự án – nhóm dự án trung ương",
+      "total_usd": 26690,
+      "share_pct": 22.2,
+      "total_vnd_m": 694,
+      "quarters": [
+        4829,
+        4829,
+        4258,
+        4258,
+        4258,
+        4258
+      ],
+      "is_total": false
+    },
+    {
+      "code": "B",
+      "name": "Nhân sự dự án – nhóm tỉnh",
+      "total_usd": 29700,
+      "share_pct": 24.8,
+      "total_vnd_m": 772,
+      "quarters": [
+        3150,
+        5310,
+        5310,
+        5310,
+        5310,
+        5310
+      ],
+      "is_total": false
+    },
+    {
+      "code": "C",
+      "name": "Phụ cấp sinh viên và nhóm xã",
+      "total_usd": 10100,
+      "share_pct": 8.4,
+      "total_vnd_m": 263,
+      "quarters": [
+        0,
+        2200,
+        2500,
+        1900,
+        1900,
+        1600
+      ],
+      "is_total": false
+    },
+    {
+      "code": "D",
+      "name": "Thiết bị và LMS",
+      "total_usd": 5800,
+      "share_pct": 4.8,
+      "total_vnd_m": 151,
+      "quarters": [
+        4300,
+        1500,
+        0,
+        0,
+        0,
+        0
+      ],
+      "is_total": false
+    },
+    {
+      "code": "E",
+      "name": "Vận hành IT (dịch vụ đám mây và đường truyền internet)",
+      "total_usd": 3090,
+      "share_pct": 2.6,
+      "total_vnd_m": 80,
+      "quarters": [
+        765,
+        465,
+        465,
+        465,
+        465,
+        465
+      ],
+      "is_total": false
+    },
+    {
+      "code": "F",
+      "name": "Đào tạo và hội thảo",
+      "total_usd": 9500,
+      "share_pct": 7.9,
+      "total_vnd_m": 247,
+      "quarters": [
+        4000,
+        0,
+        800,
+        1950,
+        2750,
+        0
+      ],
+      "is_total": false
+    },
+    {
+      "code": "G",
+      "name": "Thí điểm tại xã ('Xã không khói thuốc')",
+      "total_usd": 3800,
+      "share_pct": 3.2,
+      "total_vnd_m": 99,
+      "quarters": [
+        0,
+        0,
+        1150,
+        1150,
+        750,
+        750
+      ],
+      "is_total": false
+    },
+    {
+      "code": "H",
+      "name": "Truyền thông, chính sách và họp liên tịch",
+      "total_usd": 20520,
+      "share_pct": 17.1,
+      "total_vnd_m": 534,
+      "quarters": [
+        2000,
+        1300,
+        480,
+        1780,
+        3230,
+        11730
+      ],
+      "is_total": false
+    },
+    {
+      "code": "I",
+      "name": "Đi lại",
+      "total_usd": 4400,
+      "share_pct": 3.7,
+      "total_vnd_m": 114,
+      "quarters": [
+        800,
+        800,
+        700,
+        700,
+        700,
+        700
+      ],
+      "is_total": false
+    },
+    {
+      "code": "J",
+      "name": "Chi phí trực tiếp khác",
+      "total_usd": 4540,
+      "share_pct": 3.8,
+      "total_vnd_m": 118,
+      "quarters": [
+        240,
+        240,
+        240,
+        1040,
+        240,
+        2540
+      ],
+      "is_total": false
+    },
+    {
+      "code": "",
+      "name": "Chi phí gián tiếp",
+      "total_usd": 0,
+      "share_pct": 0.0,
+      "total_vnd_m": 0,
+      "quarters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "is_total": false
+    },
+    {
+      "code": "",
+      "name": "Dự phòng",
+      "total_usd": 1860,
+      "share_pct": 1.5,
+      "total_vnd_m": 48,
+      "quarters": [
+        316,
+        262,
+        250,
+        292,
+        309,
+        431
+      ],
+      "is_total": false
+    },
+    {
+      "code": "",
+      "name": "TỔNG CỘNG",
+      "total_usd": 120000,
+      "share_pct": 100.0,
+      "total_vnd_m": 3120,
+      "quarters": [
+        20400,
+        16906,
+        16153,
+        18845,
+        19911,
+        27784
+      ],
+      "is_total": true
+    }
+  ],
+  "disbursements": [
+    {
+      "tranche": "Đợt 1",
+      "timing": "Tháng 1 (04/2027)",
+      "conditions": "Ký thỏa thuận tài trợ; kế hoạch công việc chi tiết và kế hoạch quản lý dữ liệu được duyệt",
+      "covers": "Quý 1 + 2",
+      "amount_usd": 37307,
+      "share_pct": 31.1,
+      "cumulative_usd": 37307,
+      "amount_vnd_m": 970
+    },
+    {
+      "tranche": "Đợt 2",
+      "timing": "Tháng 7 (10/2027)",
+      "conditions": "Báo cáo tiến độ 6 tháng; vòng phân tích 1 (nền); hệ thống thu thập vận hành ổn định; báo cáo tài chính 1",
+      "covers": "Quý 3 + 4",
+      "amount_usd": 34998,
+      "share_pct": 29.2,
+      "cumulative_usd": 72305,
+      "amount_vnd_m": 910
+    },
+    {
+      "tranche": "Đợt 3",
+      "timing": "Tháng 13 (04/2028)",
+      "conditions": "Báo cáo giữa kỳ, vòng phân tích 2–3; bản thí điểm module đào tạo; đã tổ chức 4 cuộc họp liên tịch tại tỉnh; báo cáo tài chính 2",
+      "covers": "Quý 5 + 6, trừ khoản giữ lại",
+      "amount_usd": 35695,
+      "share_pct": 29.7,
+      "cumulative_usd": 108000,
+      "amount_vnd_m": 928
+    },
+    {
+      "tranche": "Đợt 4",
+      "timing": "Sau tháng 18 (10/2028)",
+      "conditions": "Nghiệm thu cuối: báo cáo tổng kết, bàn giao hệ thống và dữ liệu, kiểm toán độc lập",
+      "covers": "Khoản giữ lại",
+      "amount_usd": 12000,
+      "share_pct": 10.0,
+      "cumulative_usd": 120000,
+      "amount_vnd_m": 312
+    }
+  ],
+  "assumptions": [
+    {
+      "no": 1,
+      "text": "Tổng ngân sách 120.000 USD trong 18 tháng (04/2027 – 09/2028), theo thuyết minh ngày 24/10/2026: 2 tỉnh (Hưng Yên, Đồng Tháp), 2 Câu lạc bộ Phòng chống tác hại thuốc lá, 2 xã lớn thí điểm (mỗi tỉnh 1 xã)."
+    },
+    {
+      "no": 2,
+      "text": "Nhân sự theo cơ cấu tối 24/10/2026: nhóm dự án trung ương gồm 5 vị trí (Trưởng dự án kiêm quản lý dự án nên không có dòng quản lý dự án riêng; Trưởng nhóm IT, IT dự phòng, chuyên viên phân tích dữ liệu, và trợ lý kế toán – hành chính) và nhóm tỉnh (2 Nghiên cứu viên chính địa phương, 2 Phụ trách Truyền thông và Đào tạo cấp tỉnh – Hiệu trưởng CĐYT Thái Bình và CĐYT Đồng Tháp – và nhóm 3 người tại mỗi trường). Khoản 5.400 USD trước đây dự toán cho quản lý dự án được chuyển sang 2 Phụ trách cấp tỉnh (2 × 4,5 tháng-người × 600 USD); tổng nhân sự không đổi. Tỷ lệ thời gian được tính từ số tháng-người. Trợ lý kế toán – hành chính là kế toán của VPHA kiêm nhiệm (30%), mở sổ sách riêng cho dự án."
+    },
+    {
+      "no": 3,
+      "text": "Không mua máy tính xách tay (đã bỏ ngày 22/10/2026). Thiết bị chỉ gồm bộ lưu trữ NAS và gói LMS. Không tính chi phí gián tiếp; chi phí văn phòng được dự toán trong chi phí trực tiếp. Dự phòng được tính để tổng đúng bằng 120.000 USD."
+    },
+    {
+      "no": 4,
+      "text": "Bản tin tháng: 12 bản tin tháng từ tháng 7 (khi bắt đầu Mục tiêu 2) cộng khoảng 4 cảnh báo sớm phát hành khi có hiện tượng tăng đột biến hoặc cụm bài mới cần xác minh nhanh (dự toán 16 bản)."
+    },
+    {
+      "no": 5,
+      "text": "Đơn giá mang tính dự kiến và sẽ được điều chỉnh theo thang lương của VPHA và quy định của nhà tài trợ. Tỷ giá 26.000 đồng/USD là giả định."
+    },
+    {
+      "no": 6,
+      "text": "6 cuộc họp liên tịch: họp khởi động tại VPHA, Hà Nội (khoảng 10 người đi từ 2 tỉnh; Đồng Tháp đi máy bay), 4 cuộc họp tại tỉnh vào tháng 6 và 12 (VPHA xuống tỉnh, kết hợp chuyến công tác ở mục I.1), và họp tổng kết tại một tỉnh vào tháng 18. Đại diện Sở Y tế các tỉnh tham dự. Bài báo khoa học là việc tiếp nối sau dự án và không dự toán kinh phí."
+    },
+    {
+      "no": 7,
+      "text": "Hội thảo quốc gia (Hoạt động 2.2.2): buổi sáng nửa ngày tại Hà Nội, kết thúc trước 12:00, khoảng 60 đại biểu (Cục Phòng bệnh và các đơn vị khác của Bộ Y tế, Sở Y tế và CDC các tỉnh, 2 trường và câu lạc bộ, 2 xã, cơ quan thực thi, các trường CĐYT tỉnh khác, đối tác và báo chí). Mô hình được trình diễn trực tiếp (dashboard, thành viên câu lạc bộ kiểm chứng, LMS trên điện thoại của đại biểu) thay vì bằng slide. Họp báo diễn ra ngay sau trong buổi sáng."
+    }
+  ]
+}

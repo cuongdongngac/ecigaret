@@ -1,0 +1,24 @@
+import DefaultTheme from 'vitepress/theme'
+import './custom.css'
+import ExecutiveSnapshot from './components/ExecutiveSnapshot.vue'
+import BudgetSummaryDashboard from './components/BudgetSummaryDashboard.vue'
+import BudgetExplorer from './components/BudgetExplorer.vue'
+import DisbursementPlan from './components/DisbursementPlan.vue'
+import JobDescriptions from './components/JobDescriptions.vue'
+import TaskMatrix from './components/TaskMatrix.vue'
+import MilestoneStepper from './components/MilestoneStepper.vue'
+import PersonnelOverview from './components/PersonnelOverview.vue'
+
+export default {
+  extends: DefaultTheme,
+  enhanceApp({ app }) {
+    app.component('ExecutiveSnapshot', ExecutiveSnapshot)
+    app.component('BudgetSummaryDashboard', BudgetSummaryDashboard)
+    app.component('BudgetExplorer', BudgetExplorer)
+    app.component('DisbursementPlan', DisbursementPlan)
+    app.component('JobDescriptions', JobDescriptions)
+    app.component('TaskMatrix', TaskMatrix)
+    app.component('MilestoneStepper', MilestoneStepper)
+    app.component('PersonnelOverview', PersonnelOverview)
+  }
+}

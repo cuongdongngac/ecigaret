@@ -1,0 +1,1164 @@
+{
+  "personnel": [
+    {
+      "no": 1,
+      "group": "A. Nhóm dự án trung ương (VPHA)",
+      "title_vi": "Trưởng dự án (kiêm Quản lý dự án)",
+      "title_en": "Project Leader (also Project Manager)",
+      "name_vi": "GS.TS. Lê Vũ Anh – Chủ tịch Hội YTCC Việt Nam",
+      "name_en": "Prof. Dr. Le Vu Anh – President of VPHA",
+      "effort_vi": "Khoảng 67% x 18 tháng (12 tháng-người)",
+      "effort_en": "About 67% over 18 months (12 person-months)",
+      "budget": "10,800"
+    },
+    {
+      "no": 2,
+      "group": "A. Nhóm dự án trung ương (VPHA)",
+      "title_vi": "Trưởng nhóm IT / Kỹ sư dữ liệu",
+      "title_en": "IT Lead / Data Engineer",
+      "name_vi": "Phạm Việt Cường",
+      "name_en": "Pham Viet Cuong",
+      "effort_vi": "Khoảng 56% x 18 tháng (10 tháng-người), cao hơn ở tháng 1–6 khi xây dựng hệ thống",
+      "effort_en": "About 56% over 18 months (10 person-months), higher in months 1–6 while the system is built",
+      "budget": "8,000"
+    },
+    {
+      "no": 3,
+      "group": "A. Nhóm dự án trung ương (VPHA)",
+      "title_vi": "IT dự phòng",
+      "title_en": "Backup IT",
+      "name_vi": "Chưa xác định (To be identified)",
+      "name_en": "To be identified",
+      "effort_vi": "20% x 18 tháng (3,6 tháng-người)",
+      "effort_en": "20% over 18 months (3.6 person-months)",
+      "budget": "1,800"
+    },
+    {
+      "no": 4,
+      "group": "A. Nhóm dự án trung ương (VPHA)",
+      "title_vi": "Chuyên viên phân tích dữ liệu / Thống kê",
+      "title_en": "Data Analyst / Statistician",
+      "name_vi": "Chưa xác định (To be identified)",
+      "name_en": "To be identified",
+      "effort_vi": "Khoảng 39% x 18 tháng (7 tháng-người)",
+      "effort_en": "About 39% over 18 months (7 person-months)",
+      "budget": "4,200"
+    },
+    {
+      "no": 5,
+      "group": "A. Nhóm dự án trung ương (VPHA)",
+      "title_vi": "Trợ lý kế toán và hành chính",
+      "title_en": "Accounting and Administration Assistant",
+      "name_vi": "Chưa xác định (To be identified) – kế toán VPHA kiêm nhiệm",
+      "name_en": "To be identified – VPHA's accountant (concurrent role)",
+      "effort_vi": "30% x 18 tháng (5,4 tháng-người)",
+      "effort_en": "30% over 18 months (5.4 person-months)",
+      "budget": "1,890"
+    },
+    {
+      "no": 6,
+      "group": "B. Nhóm tỉnh",
+      "title_vi": "Nghiên cứu viên chính địa phương (Hưng Yên; Đồng Tháp)",
+      "title_en": "Local Principal Researcher (Hung Yen; Dong Thap)",
+      "name_vi": "Hưng Yên: TS. Trần Quang Trung; Đồng Tháp: TS. Nguyễn Công Cừu",
+      "name_en": "Hung Yen: Dr. Tran Quang Trung; Dong Thap: Dr. Nguyen Cong Cuu",
+      "effort_vi": "50% x 18 tháng (9 tháng-người) mỗi người",
+      "effort_en": "50% over 18 months (9 person-months) each",
+      "budget": "13,500"
+    },
+    {
+      "no": 7,
+      "group": "B. Nhóm tỉnh",
+      "title_vi": "Phụ trách Truyền thông và Đào tạo cấp tỉnh (Hưng Yên; Đồng Tháp)",
+      "title_en": "Provincial Lead for Communication and Training (Hung Yen; Dong Thap)",
+      "name_vi": "Hưng Yên: TS. Nguyễn Thu Dung – Hiệu trưởng CĐYT Thái Bình; Đồng Tháp: BSCKII Nguyễn Tấn Hưng – Hiệu trưởng CĐYT Đồng Tháp",
+      "name_en": "Hung Yen: Dr. Nguyen Thu Dung – Principal, Thai Binh Medical College; Dong Thap: BSCKII Nguyen Tan Hung – Principal, Dong Thap Medical College",
+      "effort_vi": "Khoảng 25% x 18 tháng (4,5 tháng-người) mỗi người",
+      "effort_en": "About 25% over 18 months (4.5 person-months) each",
+      "budget": "5,400"
+    },
+    {
+      "no": 8,
+      "group": "B. Nhóm tỉnh",
+      "title_vi": "Nhóm trường (3 người/trường: 1 giảng viên chính, 1 cán bộ truyền thông, 1 nhân viên hỗ trợ)",
+      "title_en": "College team (3 per college: 1 lead lecturer, 1 communication officer, 1 support staff)",
+      "name_vi": "Chưa xác định (To be identified)",
+      "name_en": "To be identified",
+      "effort_vi": "Bán thời gian, 12 tháng (tháng 4–18)",
+      "effort_en": "Part-time, 12 months (months 4–18)",
+      "budget": "10,800"
+    },
+    {
+      "no": 9,
+      "group": "C. Nhóm xã và CLB sinh viên",
+      "title_vi": "Nhóm xã (3 người/xã: 1 bác sĩ, 1 điều dưỡng, 1 nhân viên y tế thôn bản)",
+      "title_en": "Commune team (3 per commune: 1 doctor, 1 nurse, 1 village health worker)",
+      "name_vi": "Chưa xác định (To be identified)",
+      "name_en": "To be identified",
+      "effort_vi": "Phụ cấp, khoảng tháng 7–15",
+      "effort_en": "Allowance, about months 7–15",
+      "budget": "900"
+    },
+    {
+      "no": 10,
+      "group": "C. Nhóm xã và CLB sinh viên",
+      "title_vi": "Thành viên nòng cốt CLB Phòng chống tác hại thuốc lá (sinh viên)",
+      "title_en": "Core members of the Tobacco Control Clubs (students)",
+      "name_vi": "15–20 sinh viên năm 2, từ 18 tuổi, ưu tiên người địa phương",
+      "name_en": "15–20 second-year students aged ≥18, local students preferred",
+      "effort_vi": "Tình nguyện có hỗ trợ, tháng 4–18",
+      "effort_en": "Volunteer with support, months 4–18",
+      "budget": "9,200"
+    }
+  ],
+  "jds": [
+    {
+      "id": "2.1",
+      "title_vi": "2.1. Trưởng dự án (kiêm Quản lý dự án)",
+      "title_en": "Project Leader (also Project Manager)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "GS.TS. Lê Vũ Anh – Chủ tịch Hội YTCC Việt Nam",
+          "en": "Prof. Dr. Le Vu Anh – President of VPHA"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm dự án trung ương – VPHA",
+          "en": "VPHA central project team"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Nhà tài trợ (CTFK); Ban Nghiên cứu Trung ương VPHA",
+          "en": "Donor (CTFK); VPHA Central Research Board"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Khoảng 67% x 18 tháng (12 tháng-người)",
+          "en": "About 67% over 18 months (12 person-months)"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "10,800 USD – A.1: 12 tháng-người x 900 USD",
+          "en": "USD 10,800 – 12 person-months x USD 900"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Lãnh đạo chung, chịu trách nhiệm trước nhà tài trợ; trực tiếp điều hành dự án hằng ngày (không có vị trí quản lý dự án riêng).",
+          "en": "Overall leadership and accountability to the donor; directs the project day to day (there is no separate project manager)."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Điều hành kế hoạch công việc và tiến độ; ký và nộp báo cáo tiến độ, báo cáo giữa kỳ, báo cáo tổng kết (có trợ lý kế toán – hành chính hỗ trợ).\n• Chủ trì Ban Nghiên cứu Trung ương VPHA: duyệt danh sách từ khóa (Track 2), bản tin, cảnh báo sớm và các kết luận.\n• Phụ trách quan hệ với Bộ Y tế, Cục Phòng bệnh (VADP) và Sở Y tế 2 tỉnh; thống nhất quy trình chuyển thông tin với VADP.\n• Chủ trì 6 cuộc họp liên tịch (khởi động tháng 1, 4 cuộc tại tỉnh tháng 6 và 12, tổng kết tháng 18) và rà soát giữa kỳ tháng 9.\n• Chủ trì hội thảo quốc gia nửa ngày và họp báo; trình bày mô hình và hồ sơ nhân rộng với Bộ Y tế; duyệt 2 bản tóm tắt chính sách.",
+          "en": "• Directs the work plan and progress; signs and submits progress, mid-term and final reports (supported by the accounting and administration assistant).\n• Chairs the VPHA Central Research Board approving keyword lists (Track 2), bulletins, early-warning alerts and conclusions.\n• Leads relations with the Ministry of Health, VADP and the provincial Departments of Health; agrees the referral procedure with VADP.\n• Chairs the 6 joint meetings (kick-off in month 1, 4 provincial meetings in months 6 and 12, final review in month 18) and the month-9 mid-term review.\n• Leads the half-day national workshop and media briefing; presents the model and scale-up dossier to the Ministry of Health; approves the 2 policy briefs."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Kế hoạch công việc; các báo cáo tiến độ/giữa kỳ/tổng kết; 6 biên bản họp; hội thảo quốc gia; hồ sơ nhân rộng.",
+          "en": "Work plan; progress, mid-term and final reports; 6 meeting minutes; national workshop; scale-up dossier."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: hơn 50 năm trong lĩnh vực y tế công cộng, Hiệu trưởng sáng lập Trường ĐH Y tế Công cộng, tiên phong các mô hình không khói thuốc.",
+          "en": "As in the proposal: over 50 years in public health, founding principal of HUPH, pioneered smoke-free models."
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title_vi": "2.2. Trưởng nhóm IT / Kỹ sư dữ liệu",
+      "title_en": "IT Lead / Data Engineer",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Phạm Việt Cường",
+          "en": "Pham Viet Cuong"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm dự án trung ương – VPHA",
+          "en": "VPHA central project team"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng dự án",
+          "en": "Project Leader"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Khoảng 56% x 18 tháng (10 tháng-người), cao hơn ở tháng 1–6 khi xây dựng hệ thống",
+          "en": "About 56% over 18 months (10 person-months), higher in months 1–6 while the system is built"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "8,000 USD – A.2: 10 tháng-người x 800 USD",
+          "en": "USD 8,000 – 10 person-months x USD 800"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Xây dựng và vận hành hệ thống giám sát trực tuyến tập trung, cơ sở dữ liệu, dashboard và LMS; bàn giao kỹ thuật cho các trường.",
+          "en": "Builds and operates the centralised online monitoring system, database, dashboard and LMS; leads the technical handover to the colleges."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Lập bản đồ nguồn công khai theo nền tảng; xây dựng MVP 3 lớp (Apify – Supabase – Vercel/Next.js) và dashboard; sẵn sàng trước tháng 4.\n• Vận hành thu thập tự động hằng đêm từ tháng 4 (uptime ≥95%), khử trùng lặp 3 lớp, snapshot tương tác, kênh Zalo/Telegram công khai; giữ chi phí Apify ≤70 USD/tháng.\n• Bảo mật dữ liệu: ẩn danh SHA256 khi nhập, quy trình quản lý dữ liệu theo Nghị định 13/2023; lắp đặt NAS, VPN, thử sao lưu – phục hồi.\n• Cấu hình Track 1 (20 từ khóa cố định) và Track 2 (cập nhật hằng tuần) kèm nhật ký phê duyệt.\n• Thiết lập LMS (WordPress + Tutor LMS + H5P), bài giảng video hỗ trợ AI cùng giảng viên 2 trường; hỗ trợ đào tạo trực tiếp và hiệu chuẩn tháng 1.\n• Kèm cặp kỹ thuật cho nhóm trường; đóng gói bộ công cụ mã nguồn mở (SOP, codebook, gói LMS); trình diễn dashboard tại hội thảo; chủ trì bàn giao.",
+          "en": "• Maps public sources by platform; builds the 3-layer MVP (Apify – Supabase – Vercel/Next.js) and dashboard; ready before month 4.\n• Runs nightly automated collection from month 4 (uptime ≥95%), 3-layer deduplication, interaction snapshots and public Zalo/Telegram channels; keeps Apify cost ≤ USD 70/month.\n• Data security: SHA256 anonymisation at entry, data-management procedures under Decree 13/2023; installs the NAS and VPN, tests backup and restore.\n• Configures Track 1 (20 fixed keywords) and Track 2 (weekly updates) with an approval log.\n• Sets up the LMS (WordPress + Tutor LMS + H5P) and AI-assisted video lessons with lecturers of the 2 colleges; supports the month-1 in-person training and calibration.\n• Mentors the college teams technically; packages the open-source toolkit (SOP, codebook, LMS package); demonstrates the dashboard at the workshop; leads handover."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Hệ thống giám sát vận hành; nhật ký hệ thống; NAS; LMS; SOP/codebook; bộ công cụ mã nguồn mở; biên bản bàn giao.",
+          "en": "Operating monitoring system; system log; NAS; LMS; SOP/codebook; open-source toolkit; handover record."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: chuyên gia phát triển phần mềm và khoa học dữ liệu, full-stack, công cụ hỗ trợ AI, thu thập dữ liệu công khai quy mô lớn.",
+          "en": "As in the proposal: expert in software development and data science, full-stack, AI-assisted tools, large-scale public data collection."
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title_vi": "2.3. IT dự phòng",
+      "title_en": "Backup IT",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Chưa xác định (To be identified)",
+          "en": "To be identified"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm dự án trung ương – VPHA",
+          "en": "VPHA central project team"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng nhóm IT",
+          "en": "IT Lead"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "20% x 18 tháng (3,6 tháng-người)",
+          "en": "20% over 18 months (3.6 person-months)"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "1,800 USD – A.3: 3,6 tháng-người x 500 USD",
+          "en": "USD 1,800 – 3.6 person-months x USD 500"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Dự phòng cho Trưởng nhóm IT, bảo đảm hệ thống chạy liên tục (giảm rủi ro nhóm IT nhỏ).",
+          "en": "Backup for the IT Lead, ensuring continuity of the system (mitigating the small-IT-team risk)."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Theo dõi các lượt thu thập hằng đêm và nhật ký hệ thống; xử lý sự cố khi Trưởng nhóm IT vắng.\n• Tham gia kiểm thử hệ thống theo giai đoạn; ghi chép đầy đủ các quy trình kỹ thuật.\n• Hỗ trợ vận hành NAS, sao lưu – phục hồi và LMS; hỗ trợ người dùng LMS ở 2 trường.",
+          "en": "• Monitors nightly collection runs and system logs; handles incidents when the IT Lead is unavailable.\n• Takes part in staged system testing; documents all technical procedures.\n• Supports NAS operation, backup and restore, and the LMS; supports LMS users at the 2 colleges."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Nhật ký vận hành; tài liệu quy trình kỹ thuật; hệ thống không gián đoạn.",
+          "en": "Operations log; technical procedure documents; uninterrupted system."
+        },
+        {
+          "label_vi": "Yêu cầu (gợi ý)",
+          "label_en": "Requirements (suggested)",
+          "vi": "Gợi ý (hồ sơ chưa nêu): kỹ sư CNTT có kinh nghiệm web/cơ sở dữ liệu (PostgreSQL), Linux/NAS, sao lưu.",
+          "en": "Suggested (not stated in the proposal): IT engineer with web/database (PostgreSQL), Linux/NAS and backup experience."
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title_vi": "2.4. Chuyên viên phân tích dữ liệu / Thống kê",
+      "title_en": "Data Analyst / Statistician",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Chưa xác định (To be identified)",
+          "en": "To be identified"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm dự án trung ương – VPHA",
+          "en": "VPHA central project team"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng dự án (phối hợp Trưởng nhóm IT)",
+          "en": "Project Leader (working with the IT Lead)"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Khoảng 39% x 18 tháng (7 tháng-người)",
+          "en": "About 39% over 18 months (7 person-months)"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "4,200 USD – A.4: 7 tháng-người x 600 USD",
+          "en": "USD 4,200 – 7 person-months x USD 600"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Biến dữ liệu giám sát thành bằng chứng: phân tích xu hướng, so sánh 2 tỉnh, bảo đảm chất lượng dữ liệu.",
+          "en": "Turns monitoring data into evidence: trend analysis, comparison of the two provinces, data quality."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Phân tích xu hướng và chuỗi thời gian ngắt quãng (ITS) theo nhóm hashtag và mốc chính sách (NQ 173, NĐ 371, NĐ 90 và mốc mới).\n• Thực hiện 4 vòng phân tích (tháng 6, 10, 14, 18), so sánh 2 tỉnh, không quy thay đổi chỉ cho lệnh cấm.\n• Chuẩn bị số liệu cho 12 bản tin tháng (từ tháng 7) và khoảng 4 cảnh báo sớm gửi VADP.\n• Kiểm tra chất lượng dữ liệu nội bộ hằng quý; phối hợp chuyên gia độc lập đánh giá giữa kỳ và cuối kỳ; dashboard.\n• Tính kết quả hiệu chuẩn (độ nhạy, độ đặc hiệu, kappa); phân tích khảo sát ẩn danh nhỏ; số liệu cho báo cáo chia sẻ với xã và tóm tắt chính sách.",
+          "en": "• Trend and interrupted time series (ITS) analysis by hashtag group and policy milestone (Resolution 173, Decree 371, Decree 90 and new milestones).\n• Conducts 4 analysis rounds (months 6, 10, 14, 18) comparing the two provinces, without attributing changes solely to the ban.\n• Prepares data for the 12 monthly bulletins (from month 7) and about 4 early-warning alerts to VADP.\n• Quarterly internal data-quality checks; works with the external expert on mid-term and final audits; dashboards.\n• Computes calibration results (sensitivity, specificity, kappa); analyses the small anonymous survey; provides data for commune data-sharing reports and policy briefs."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "4 báo cáo phân tích + bộ dữ liệu ẩn danh có nguồn gốc; số liệu bản tin/cảnh báo; báo cáo chất lượng dữ liệu hằng quý.",
+          "en": "4 analysis reports + anonymised datasets with provenance; data for bulletins/alerts; quarterly data-quality reports."
+        },
+        {
+          "label_vi": "Yêu cầu (gợi ý)",
+          "label_en": "Requirements (suggested)",
+          "vi": "Gợi ý (hồ sơ chưa nêu): thống kê/dịch tễ học; thành thạo R hoặc Python/Stata; có kinh nghiệm phân tích chuỗi thời gian.",
+          "en": "Suggested (not stated in the proposal): statistics/epidemiology; R or Python/Stata; experience in time-series analysis."
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title_vi": "2.5. Trợ lý kế toán và hành chính",
+      "title_en": "Accounting and Administration Assistant",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Chưa xác định (To be identified) – kế toán VPHA kiêm nhiệm",
+          "en": "To be identified – VPHA's accountant (concurrent role)"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm dự án trung ương – VPHA",
+          "en": "VPHA central project team"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng dự án",
+          "en": "Project Leader"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "30% x 18 tháng (5,4 tháng-người)",
+          "en": "30% over 18 months (5.4 person-months)"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "1,890 USD – A.5: 5,4 tháng-người x 350 USD",
+          "en": "USD 1,890 – 5.4 person-months x USD 350"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Quản lý tài chính, hành chính, hậu cần; hỗ trợ Trưởng dự án điều hành hằng ngày.",
+          "en": "Financial management, administration and logistics; supports the Project Leader in day-to-day management."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Quản lý tài chính, mở sổ sách kế toán riêng cho dự án; theo dõi chi phí hằng tháng.\n• Mua sắm (NAS, dịch vụ đám mây, đường truyền), hợp đồng và phụ cấp (nhóm trường, nhóm xã, thành viên CLB).\n• Hậu cần cho đào tạo, hội thảo, họp liên tịch và chuyến công tác tỉnh/xã.\n• Báo cáo tài chính theo các đợt giải ngân; chuẩn bị hồ sơ cho kiểm toán tài chính độc lập sau tháng 18.",
+          "en": "• Financial management with separate project accounts; monthly cost tracking.\n• Procurement (NAS, cloud services, internet line), contracts and allowances (college teams, commune teams, club members).\n• Logistics for trainings, workshops, joint meetings and provincial/commune field trips.\n• Financial reports for each disbursement tranche; prepares for the independent financial audit after month 18."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Sổ sách dự án; báo cáo tài chính từng đợt; hồ sơ mua sắm, hợp đồng; hồ sơ kiểm toán.",
+          "en": "Project accounts; financial report for each tranche; procurement and contract files; audit file."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: kế toán của VPHA kiêm nhiệm.",
+          "en": "As in the proposal: VPHA's accountant in a concurrent role."
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "title_vi": "2.6. Nghiên cứu viên chính địa phương (Hưng Yên; Đồng Tháp)",
+      "title_en": "Local Principal Researcher (Hung Yen; Dong Thap)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Hưng Yên: TS. Trần Quang Trung; Đồng Tháp: TS. Nguyễn Công Cừu",
+          "en": "Hung Yen: Dr. Tran Quang Trung; Dong Thap: Dr. Nguyen Cong Cuu"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Nhóm tỉnh – Hưng Yên / Đồng Tháp",
+          "en": "Provincial team – Hung Yen / Dong Thap"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng dự án",
+          "en": "Project Leader"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "50% x 18 tháng (9 tháng-người) mỗi người",
+          "en": "50% over 18 months (9 person-months) each"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "13,500 USD – B.1–B.2: 2 người x 9 tháng-người x 750 USD (6.750 USD/người)",
+          "en": "USD 13,500 – 2 x 9 person-months x USD 750"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Đưa khung giám sát chung vào bối cảnh địa phương; giám sát chuyên môn nhóm trường và nhóm xã tại tỉnh.",
+          "en": "Adapts the common monitoring framework to the local context; provides technical supervision of the college and commune teams in the province."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Điều chỉnh quy trình giám sát và danh sách từ khóa cho phù hợp địa phương, trong khung chung VPHA đặt ra.\n• Trinh sát thực địa (tháng 2–3); đề xuất từ khóa có bằng chứng hằng tuần cho Track 2; xem xét đề xuất từ thực địa.\n• Giám sát nhóm trường (CĐYT Thái Bình / CĐYT Đồng Tháp) và nhóm xã.\n• Chọn xã thí điểm, ký MOU với Trạm Y tế, lập nhóm xã; tổ chức tập huấn lại nhóm xã (2 buổi).\n• Chia sẻ kết quả với Sở Y tế; dự các cuộc họp liên tịch; phối hợp khảo sát ẩn danh nhỏ tại trường.",
+          "en": "• Adapts the monitoring protocol and keyword list to the local context, within the common framework set by VPHA.\n• Field reconnaissance (months 2–3); weekly evidence-based keyword proposals for Track 2; reviews keyword proposals from the field.\n• Supervises the college team (Thai Binh / Dong Thap Medical College) and the commune team.\n• Selects the pilot commune, signs the MOU with the Commune Health Station, sets up the commune team; organises commune team re-training (2 sessions).\n• Shares results with the provincial Department of Health; attends the joint meetings; coordinates the small anonymous survey at the college."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Phiếu đề xuất từ khóa; MOU với Trạm Y tế; báo cáo khảo sát; báo cáo tại các cuộc họp liên tịch.",
+          "en": "Keyword proposal forms; MOU with the Commune Health Station; survey report; reports to the joint meetings."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: TS. Trần Quang Trung – nguyên Giám đốc BV huyện Tiền Hải (Thái Bình); TS. Nguyễn Công Cừu – nguyên Hiệu trưởng CĐYT Đồng Tháp.",
+          "en": "As in the proposal: Dr. Tran Quang Trung – former Director of Tien Hai District Hospital (Thai Binh); Dr. Nguyen Cong Cuu – former Dean of Dong Thap Medical College."
+        }
+      ]
+    },
+    {
+      "id": "2.7",
+      "title_vi": "2.7. Phụ trách Truyền thông và Đào tạo cấp tỉnh (Hưng Yên; Đồng Tháp)",
+      "title_en": "Provincial Lead for Communication and Training (Hung Yen; Dong Thap)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Hưng Yên: TS. Nguyễn Thu Dung – Hiệu trưởng CĐYT Thái Bình; Đồng Tháp: BSCKII Nguyễn Tấn Hưng – Hiệu trưởng CĐYT Đồng Tháp",
+          "en": "Hung Yen: Dr. Nguyen Thu Dung – Principal, Thai Binh Medical College; Dong Thap: BSCKII Nguyen Tan Hung – Principal, Dong Thap Medical College"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Trường CĐYT Thái Bình / CĐYT Đồng Tháp",
+          "en": "Thai Binh / Dong Thap Medical College"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng dự án",
+          "en": "Project Leader"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Khoảng 25% x 18 tháng (4,5 tháng-người) mỗi người",
+          "en": "About 25% over 18 months (4.5 person-months) each"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "5,400 USD – B.3: 2 người x 4,5 tháng-người x 600 USD (2.700 USD/người)",
+          "en": "USD 5,400 – 2 x 4.5 person-months x USD 600"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Lãnh đạo truyền thông và đào tạo tại tỉnh; đưa module vào kế hoạch đào tạo chính thức của trường để bền vững.",
+          "en": "Leads local communication and training; embeds the module in the college's official training plan for sustainability."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Cùng cán bộ truyền thông của trường thực hiện truyền thông địa phương: câu chuyện tuân thủ, tài liệu IEC, thông điệp phản bác cho giới trẻ – trong khung thông điệp chung của VPHA.\n• Chỉ đạo xây dựng module đào tạo, hồ sơ CME và nội dung LMS cùng nhóm trường; trình Hội đồng trường duyệt.\n• Ra quyết định thành lập, điều lệ và lễ ra mắt CLB Phòng chống tác hại thuốc lá; huy động trường cho CLB.\n• Tổ chức 2 đợt tập huấn lại toàn trường (100–150 sinh viên); cam kết đưa module vào kế hoạch đào tạo lại 2028–2029.\n• Tham dự họp liên tịch và hội thảo quốc gia.",
+          "en": "• With the college communication officer, leads local communication: compliance stories, IEC materials and counter-messaging for young people – within VPHA's common messages.\n• Directs development of the training module, CME dossier and LMS content with the college team; submits to the College Board.\n• Issues the establishment decision and charter and launches the Tobacco Control Club; mobilises the college for the club.\n• Organises 2 college-wide re-training rounds (100–150 students); commits to include the module in the 2028–2029 re-training plan.\n• Attends the joint meetings and the national workshop."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Quyết định thành lập CLB; tài liệu IEC, câu chuyện tuân thủ; module + hồ sơ CME; thư cam kết của trường.",
+          "en": "Club establishment decision; IEC materials, compliance stories; module + CME dossier; college commitment letter."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: TS. Nguyễn Thu Dung – ĐBQH 3 khóa, tác giả nhiều ấn phẩm giáo dục cấp quốc gia; BSCKII Nguyễn Tấn Hưng – Hiệu trưởng CĐYT Đồng Tháp.",
+          "en": "As in the proposal: Dr. Nguyen Thu Dung – member of the National Assembly for three terms, author of national publications in education; BSCKII Nguyen Tan Hung – Principal of Dong Thap Medical College."
+        }
+      ]
+    },
+    {
+      "id": "2.8",
+      "title_vi": "2.8. Nhóm trường (3 người/trường: 1 giảng viên chính, 1 cán bộ truyền thông, 1 nhân viên hỗ trợ)",
+      "title_en": "College team (3 per college: 1 lead lecturer, 1 communication officer, 1 support staff)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Chưa xác định (To be identified)",
+          "en": "To be identified"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Trường CĐYT Thái Bình và CĐYT Đồng Tháp",
+          "en": "Thai Binh and Dong Thap Medical Colleges"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Phụ trách Truyền thông và Đào tạo cấp tỉnh; chuyên môn: Nghiên cứu viên chính địa phương",
+          "en": "Provincial Lead for Communication and Training; technical: Local Principal Researcher"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Bán thời gian, 12 tháng (tháng 4–18)",
+          "en": "Part-time, 12 months (months 4–18)"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "10,800 USD – B.4–B.5: 2 trường x 3 người x 12 tháng x 150 USD",
+          "en": "USD 10,800 – 2 colleges x 3 people x 12 months x USD 150"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Hướng dẫn CLB và thực hiện công việc tại trường; tự tổ chức công việc trong mục tiêu, quy trình và thông điệp chung của VPHA.",
+          "en": "Guides the club and carries out the work at the college; organises its own work within VPHA's common objectives, protocol and messages."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Chung cả nhóm: hướng dẫn CLB; sàng lọc trước đề xuất từ khóa; bảo đảm an toàn sinh viên (nguyên tắc 'ba Không'); cùng xây dựng module và hồ sơ CME; chia sẻ kinh nghiệm tại họp liên tịch.\n• Giảng viên chính (phân công gợi ý): phụ trách chuyên môn CLB, hiệu chuẩn, bài giảng/kịch bản video LMS, các đợt tập huấn lại.\n• Cán bộ truyền thông (theo hồ sơ): cùng Phụ trách cấp tỉnh làm câu chuyện tuân thủ, tài liệu IEC, thông điệp phản bác cho giới trẻ trong tỉnh.\n• Nhân viên hỗ trợ (phân công gợi ý): hậu cần hoạt động CLB, tập huấn, họp; lưu hồ sơ; hỗ trợ chuyển dữ liệu hằng tháng cho Trạm Y tế xã.",
+          "en": "• Whole team: guides the club; pre-screens keyword proposals; ensures student safety ('three Nos'); co-develops the module and CME dossier; shares experience at the joint meetings.\n• Lead lecturer (suggested split): technical lead for the club, calibration, LMS lessons/video scripts, re-training rounds.\n• Communication officer (as in the proposal): with the Provincial Lead, produces compliance stories, IEC materials and counter-messaging for young people in the province.\n• Support staff (suggested split): logistics for club activities, trainings and meetings; records; supports the monthly data sharing with the Commune Health Station."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Phiếu đề xuất đã sàng lọc; tài liệu truyền thông; bài giảng LMS; biên bản đánh giá tập huấn lại.",
+          "en": "Pre-screened proposal forms; communication materials; LMS lessons; re-training evaluation minutes."
+        },
+        {
+          "label_vi": "Yêu cầu (gợi ý)",
+          "label_en": "Requirements (suggested)",
+          "vi": "Gợi ý (hồ sơ chưa nêu): cán bộ, giảng viên của trường; ưu tiên người có kinh nghiệm công tác sinh viên/truyền thông.",
+          "en": "Suggested (not stated in the proposal): college staff or lecturers; experience with student work/communication preferred."
+        }
+      ]
+    },
+    {
+      "id": "2.9",
+      "title_vi": "2.9. Nhóm xã (3 người/xã: 1 bác sĩ, 1 điều dưỡng, 1 nhân viên y tế thôn bản)",
+      "title_en": "Commune team (3 per commune: 1 doctor, 1 nurse, 1 village health worker)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "Chưa xác định (To be identified)",
+          "en": "To be identified"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "Trạm Y tế 2 xã thí điểm (1 xã/tỉnh)",
+          "en": "Commune Health Stations of the 2 pilot communes (1 per province)"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Trưởng Trạm Y tế xã; chuyên môn: Nghiên cứu viên chính địa phương",
+          "en": "Head of the Commune Health Station; technical: Local Principal Researcher"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Phụ cấp, khoảng tháng 7–15",
+          "en": "Allowance, about months 7–15"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "900 USD – C.3: 6 người x 150 USD",
+          "en": "USD 900 – 6 people x USD 150"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Thực hiện thí điểm 'Xã không khói thuốc', đưa phòng chống tác hại thuốc lá vào chăm sóc sức khỏe ban đầu theo Nghị quyết 72.",
+          "en": "Implements the 'Smoke-free Commune' pilot, integrating tobacco control into primary health care under Resolution 72."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Nhận và sử dụng dữ liệu CLB chia sẻ hằng tháng để hiểu nguy cơ của giới trẻ trong xã.\n• Tham gia 2 buổi tập huấn lại (module CME, tư vấn về sản phẩm thuốc lá mới, truyền thông cộng đồng).\n• Lập bản đồ 'Xã không khói thuốc' (đánh dấu hộ cam kết) và kế hoạch hành động của Trạm Y tế.\n• Phân công gợi ý: bác sĩ – chủ trì kế hoạch hành động, tư vấn; điều dưỡng – tư vấn, truyền thông, ghi chép; nhân viên y tế thôn bản – vận động hộ gia đình, cập nhật bản đồ.\n• Tham dự các cuộc họp liên tịch tại tỉnh.",
+          "en": "• Receives and uses the monthly data shared by the club to understand young people's risks in the commune.\n• Attends 2 re-training sessions (CME module, counselling on new tobacco products, community communication).\n• Produces the 'Smoke-free Commune' map (marking committed households) and the health station's action plan.\n• Suggested split: doctor – leads the action plan, counselling; nurse – counselling, communication, records; village health worker – mobilises households, updates the map.\n• Takes part in the provincial joint meetings."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Bản đồ hộ cam kết; kế hoạch hành động của Trạm Y tế; báo cáo chia sẻ dữ liệu (cùng CLB).",
+          "en": "Committed-household map; health-station action plan; data-sharing report (with the club)."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: nhân viên Trạm Y tế xã thí điểm.",
+          "en": "As in the proposal: staff linked to the pilot Commune Health Station."
+        }
+      ]
+    },
+    {
+      "id": "2.10",
+      "title_vi": "2.10. Thành viên nòng cốt CLB Phòng chống tác hại thuốc lá (sinh viên)",
+      "title_en": "Core members of the Tobacco Control Clubs (students)",
+      "fields": [
+        {
+          "label_vi": "Người đảm nhận",
+          "label_en": "Name",
+          "vi": "15–20 sinh viên năm 2, từ 18 tuổi, ưu tiên người địa phương",
+          "en": "15–20 second-year students aged ≥18, local students preferred"
+        },
+        {
+          "label_vi": "Đơn vị",
+          "label_en": "Unit",
+          "vi": "CLB tại CĐYT Thái Bình và CĐYT Đồng Tháp",
+          "en": "Clubs at Thai Binh and Dong Thap Medical Colleges"
+        },
+        {
+          "label_vi": "Báo cáo cho",
+          "label_en": "Reports to",
+          "vi": "Giảng viên chính của nhóm trường",
+          "en": "Lead lecturer of the college team"
+        },
+        {
+          "label_vi": "Thời lượng",
+          "label_en": "Level of effort",
+          "vi": "Tình nguyện có hỗ trợ, tháng 4–18",
+          "en": "Volunteer with support, months 4–18"
+        },
+        {
+          "label_vi": "Kinh phí",
+          "label_en": "Budget",
+          "vi": "9,200 USD – C.1: 20 người x 400 USD (theo chất lượng đề xuất) + C.2: thưởng TOT 1.200 USD",
+          "en": "USD 9,200 – C.1 20 x USD 400 (quality-based) + C.2 TOT incentive USD 1,200"
+        },
+        {
+          "label_vi": "Mục đích vị trí",
+          "label_en": "Purpose",
+          "vi": "Lực lượng tiên phong trinh sát ngôn ngữ thực địa và kiểm chứng bằng chứng; trở thành giảng viên nguồn (TOT).",
+          "en": "Pioneering force for field linguistic reconnaissance and evidence verification; become trainers (TOT)."
+        },
+        {
+          "label_vi": "Nhiệm vụ chính",
+          "label_en": "Main duties",
+          "vi": "• Trinh sát thực địa; điền phiếu đề xuất hashtag có bằng chứng (hashtag, nền tảng, ví dụ, ý nghĩa, điểm 3 tiêu chí).\n• Kiểm chứng và ẩn danh bài đăng; đạt chuẩn hiệu chuẩn (độ nhạy ≥0,85, độ đặc hiệu ≥0,80, kappa ≥0,61); tuân thủ 'ba Không' (không tương tác, không tìm cá nhân, không làm một mình).\n• Làm giảng viên trong 2 đợt tập huấn lại toàn trường.\n• Làm cầu nối, chia sẻ dữ liệu hằng tháng với Trạm Y tế xã; trình diễn quy trình kiểm chứng tại hội thảo quốc gia.",
+          "en": "• Field reconnaissance; evidence-based hashtag proposal forms (hashtag, platform, example, meaning, three-criteria score).\n• Verifies and anonymises posts; meets calibration targets (sensitivity ≥0.85, specificity ≥0.80, kappa ≥0.61); follows the 'three Nos' (no interaction, no personal search, no solo work).\n• Serve as lecturers in the 2 college-wide re-training rounds.\n• Act as a bridge, sharing data monthly with the Commune Health Station; demonstrate verification at the national workshop."
+        },
+        {
+          "label_vi": "Sản phẩm chính",
+          "label_en": "Key outputs",
+          "vi": "Phiếu đề xuất; kết quả hiệu chuẩn; 15–20 giảng viên TOT; 200–300 sinh viên được tập huấn lại.",
+          "en": "Proposal forms; calibration results; 15–20 TOT trainers; 200–300 students re-trained."
+        },
+        {
+          "label_vi": "Yêu cầu",
+          "label_en": "Requirements",
+          "vi": "Theo hồ sơ: từ 18 tuổi, sinh viên năm 2, ưu tiên sinh viên địa phương.",
+          "en": "As in the proposal: aged ≥18, second-year students, local students preferred."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.1",
+      "task_vi": "Hoàn thiện kế hoạch công việc chi tiết và kế hoạch quản lý dữ liệu (điều kiện giải ngân đợt 1)",
+      "task_en": "Finalise the detailed work plan and data management plan (condition for tranche 1)",
+      "output_vi": "Kế hoạch được duyệt",
+      "output_en": "Approved plans",
+      "timing_vi": "T1\nM1",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "IT, DA, ACC"
+    },
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.2",
+      "task_vi": "Xuống 2 tỉnh 2 tuần sau họp khởi động: chốt nhân sự, ra mắt CLB, đào tạo trực tiếp 2 ngày",
+      "task_en": "Provincial visits 2 weeks after kick-off: confirm teams, launch clubs, 2-day in-person training",
+      "output_vi": "Nhân sự tỉnh được chốt; CLB ra mắt",
+      "output_en": "Local teams confirmed; clubs launched",
+      "timing_vi": "T1\nM1",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "IT, LPR, PLCT, ACC"
+    },
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.3",
+      "task_vi": "Rà soát giữa kỳ: hệ thống IT, module đào tạo, thí điểm xã; điều chỉnh trần thu thập, chi phí Apify, chất lượng thành viên",
+      "task_en": "Mid-term review: IT system, training module, commune pilot; adjust collection cap, Apify cost, member quality",
+      "output_vi": "Báo cáo rà soát giữa kỳ",
+      "output_en": "Mid-term review note",
+      "timing_vi": "T9\nM9",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "IT, DA, LPR, PLCT"
+    },
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.4",
+      "task_vi": "Báo cáo tiến độ và tài chính theo đợt giải ngân (6 tháng, giữa kỳ, tổng kết)",
+      "task_en": "Progress and financial reports per disbursement tranche (6-month, mid-term, final)",
+      "output_vi": "3 bộ báo cáo tiến độ + tài chính",
+      "output_en": "3 sets of progress + financial reports",
+      "timing_vi": "T6, T12, T18\nM6, M12, M18",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "ACC, DA"
+    },
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.5",
+      "task_vi": "Kiểm tra chất lượng dữ liệu nội bộ hằng quý; đánh giá chất lượng dữ liệu độc lập giữa kỳ và cuối kỳ",
+      "task_en": "Quarterly internal data-quality checks; external data-quality audits at mid-term and end",
+      "output_vi": "Báo cáo chất lượng dữ liệu",
+      "output_en": "Data-quality reports",
+      "timing_vi": "T6, T9, T12, T15, T18\nM6, M9, M12, M15, M18",
+      "timing_en": "",
+      "lead": "DA",
+      "support": "IT"
+    },
+    {
+      "category_vi": "Quản lý dự án",
+      "category_en": "Project management",
+      "code": "QL.6",
+      "task_vi": "Theo dõi chi phí hằng tháng; kiểm toán tài chính độc lập sau tháng 18",
+      "task_en": "Monthly cost tracking; independent financial audit after month 18",
+      "output_vi": "Báo cáo kiểm toán",
+      "output_en": "Audit report",
+      "timing_vi": "T1–18\nM1–18",
+      "timing_en": "",
+      "lead": "ACC",
+      "support": "PL"
+    },
+    {
+      "category_vi": "Mục tiêu 1 – Hệ thống giám sát trực tuyến",
+      "category_en": "Objective 1 – Online monitoring system",
+      "code": "1.1.1",
+      "task_vi": "Lập bản đồ nguồn công khai; xây dựng MVP; chốt Track 1 (20 từ khóa), codebook, ẩn danh SHA256; quy trình quản lý dữ liệu; lắp NAS, thử sao lưu – phục hồi; thiết lập LMS; bộ mô phỏng 50 mục",
+      "task_en": "Map public sources; build MVP; finalise Track 1 (20 keywords), codebook, SHA256 anonymisation; data-management procedures; install NAS, test backup/restore; set up LMS; 50-item simulation set",
+      "output_vi": "Hệ thống sẵn sàng trước tháng 4; SOP V0.1; NAS; LMS",
+      "output_en": "System ready before month 4; SOP V0.1; NAS; LMS",
+      "timing_vi": "T1–3\nM1–3",
+      "timing_en": "",
+      "lead": "IT",
+      "support": "BIT, DA, PL (duyệt/approve)"
+    },
+    {
+      "category_vi": "Mục tiêu 1 – Hệ thống giám sát trực tuyến",
+      "category_en": "Objective 1 – Online monitoring system",
+      "code": "1.1.1b",
+      "task_vi": "Trinh sát thực địa và kiểm thử hệ thống",
+      "task_en": "Field reconnaissance and system testing",
+      "output_vi": "Kết quả kiểm thử; phiếu trinh sát",
+      "output_en": "Test results; reconnaissance forms",
+      "timing_vi": "T2–3\nM2–3",
+      "timing_en": "",
+      "lead": "LPR",
+      "support": "IT, CT, CLB"
+    },
+    {
+      "category_vi": "Mục tiêu 1 – Hệ thống giám sát trực tuyến",
+      "category_en": "Objective 1 – Online monitoring system",
+      "code": "1.1.2",
+      "task_vi": "Thu thập tự động hằng đêm từ tháng 4 (uptime ≥95%), khử trùng lặp 3 lớp, snapshot, kênh Zalo/Telegram công khai",
+      "task_en": "Nightly automated collection from month 4 (uptime ≥95%), 3-layer deduplication, snapshots, public Zalo/Telegram channels",
+      "output_vi": "500–800 bài/tháng; nhật ký hệ thống",
+      "output_en": "500–800 posts/month; system log",
+      "timing_vi": "T4–18\nM4–18",
+      "timing_en": "",
+      "lead": "IT",
+      "support": "BIT"
+    },
+    {
+      "category_vi": "Mục tiêu 1 – Hệ thống giám sát trực tuyến",
+      "category_en": "Objective 1 – Online monitoring system",
+      "code": "1.2.1",
+      "task_vi": "Quản lý Track 2 cập nhật hằng tuần (chỉ bổ sung, không thay Track 1) với nhật ký phê duyệt và phiếu đề xuất có bằng chứng",
+      "task_en": "Manage Track 2 weekly updates (additive only) with approval log and evidence-based proposal forms",
+      "output_vi": "Danh sách cập nhật hằng tuần + nhật ký phê duyệt",
+      "output_en": "Weekly updated list + approval log",
+      "timing_vi": "T2–18\nM2–18",
+      "timing_en": "",
+      "lead": "IT",
+      "support": "PL (duyệt/approve), LPR, CT, CLB"
+    },
+    {
+      "category_vi": "Mục tiêu 1 – Hệ thống giám sát trực tuyến",
+      "category_en": "Objective 1 – Online monitoring system",
+      "code": "1.2.2",
+      "task_vi": "Đánh dấu các mốc chính sách trên trục thời gian (NQ 173, NĐ 371, NĐ 90, Luật sửa đổi 01/7/2027 và mốc mới)",
+      "task_en": "Mark policy milestones on the timeline (Res. 173, Decree 371, Decree 90, revised Law 1 Jul 2027, new milestones)",
+      "output_vi": "Trục thời gian có mốc chính sách",
+      "output_en": "Timeline with policy markers",
+      "timing_vi": "T1–18\nM1–18",
+      "timing_en": "",
+      "lead": "DA",
+      "support": "IT"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.1.0",
+      "task_vi": "Thống nhất quy trình chuyển thông tin với VADP (VPHA chỉ cung cấp bằng chứng, không thực thi)",
+      "task_en": "Agree the referral procedure with VADP (VPHA provides evidence only, does not enforce)",
+      "output_vi": "Quy trình chuyển thông tin",
+      "output_en": "Referral procedure",
+      "timing_vi": "T1–6\nM1–6",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "DA"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.1.1",
+      "task_vi": "4 vòng phân tích (tháng 6, 10, 14, 18), so sánh 2 tỉnh",
+      "task_en": "4 analysis rounds (months 6, 10, 14, 18) comparing the two provinces",
+      "output_vi": "4 báo cáo + bộ dữ liệu ẩn danh",
+      "output_en": "4 reports + anonymised datasets",
+      "timing_vi": "T6, T10, T14, T18\nM6, M10, M14, M18",
+      "timing_en": "",
+      "lead": "DA",
+      "support": "IT, PL"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.1.2",
+      "task_vi": "12 bản tin tháng (từ tháng 7) và khoảng 4 cảnh báo sớm gửi VADP",
+      "task_en": "12 monthly bulletins (from month 7) and about 4 early-warning alerts to VADP",
+      "output_vi": "12 bản tin + ~4 cảnh báo có link bài công khai đã kiểm chứng",
+      "output_en": "12 bulletins + ~4 alerts with verified public links",
+      "timing_vi": "T7–18\nM7–18",
+      "timing_en": "",
+      "lead": "DA",
+      "support": "IT, PL (duyệt/approve)"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.2.1",
+      "task_vi": "10 câu chuyện tuân thủ ẩn danh, 2 bản tóm tắt chính sách, 1 bộ công cụ mã nguồn mở",
+      "task_en": "10 anonymised compliance stories, 2 policy briefs, 1 open-source toolkit",
+      "output_vi": "10 câu chuyện; 2 tóm tắt chính sách; bộ công cụ (SOP, codebook, gói LMS)",
+      "output_en": "10 stories; 2 briefs; toolkit (SOP, codebook, LMS package)",
+      "timing_vi": "T13–18\nM13–18",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "PLCT, CT, DA, IT"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.2.2",
+      "task_vi": "Hội thảo quốc gia nửa ngày tại Hà Nội (sáng, xong trước 12:00, ~60 đại biểu, trình diễn mô hình chạy thật) + họp báo",
+      "task_en": "Half-day national workshop in Hanoi (morning, ends by 12:00, ~60 participants, live demonstration) + media briefing",
+      "output_vi": "Biên bản hội thảo; hồ sơ nhân rộng; đưa tin báo chí",
+      "output_en": "Workshop minutes; scale-up dossier; media coverage",
+      "timing_vi": "T18\nM18",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "IT, DA, ACC, PLCT, CLB, COM"
+    },
+    {
+      "category_vi": "Mục tiêu 2 – Bằng chứng cho thực thi và chính sách",
+      "category_en": "Objective 2 – Evidence for enforcement and policy",
+      "code": "2.2.3",
+      "task_vi": "6 cuộc họp liên tịch: khởi động tại Hà Nội (T1); 4 cuộc tại 2 tỉnh (T6, T12); tổng kết, bàn giao tại 1 tỉnh (T18)",
+      "task_en": "6 joint meetings: kick-off in Hanoi (M1); 4 provincial meetings (M6, M12); final review and handover in one province (M18)",
+      "output_vi": "6 biên bản kèm việc cần làm tiếp",
+      "output_en": "6 minutes with follow-up actions",
+      "timing_vi": "T1, T6, T12, T18\nM1, M6, M12, M18",
+      "timing_en": "",
+      "lead": "PL",
+      "support": "ACC, LPR, PLCT, CT, COM"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.1.1",
+      "task_vi": "Thành lập 2 CLB mới (quyết định, điều lệ, lễ ra mắt cùng Sở Y tế)",
+      "task_en": "Establish 2 new clubs (decision, charter, launch with the DOH)",
+      "output_vi": "2 quyết định; 2 điều lệ",
+      "output_en": "2 decisions; 2 charters",
+      "timing_vi": "T1\nM1",
+      "timing_en": "",
+      "lead": "PLCT",
+      "support": "CT, LPR, PL"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.1.2",
+      "task_vi": "Tuyển 15–20 thành viên nòng cốt (≥18 tuổi, sinh viên năm 2, ưu tiên người địa phương)",
+      "task_en": "Recruit 15–20 core members (≥18, second-year, local preferred)",
+      "output_vi": "Danh sách thành viên",
+      "output_en": "Member list",
+      "timing_vi": "T1\nM1",
+      "timing_en": "",
+      "lead": "CT",
+      "support": "PLCT, LPR"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.1.3",
+      "task_vi": "Đào tạo trực tiếp 2 ngày và hiệu chuẩn tuần 0 (độ nhạy ≥0,85; đặc hiệu ≥0,80; kappa ≥0,61); sau đó đào tạo trực tuyến qua LMS",
+      "task_en": "2-day in-person training and week-0 calibration (sens. ≥0.85; spec. ≥0.80; kappa ≥0.61); then online training via LMS",
+      "output_vi": "Tài liệu, kết quả hiệu chuẩn, 15–20 TOT",
+      "output_en": "Materials, calibration results, 15–20 TOT",
+      "timing_vi": "T1, T4–18\nM1, M4–18",
+      "timing_en": "",
+      "lead": "IT",
+      "support": "PL, DA, LPR, CT"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.1.4",
+      "task_vi": "Khảo sát ẩn danh nhỏ tại 2 trường (sau khi được duyệt đạo đức)",
+      "task_en": "Small anonymous survey at the 2 colleges (after ethics approval)",
+      "output_vi": "2 báo cáo khảo sát",
+      "output_en": "2 survey reports",
+      "timing_vi": "T7–9, T13–15\nM7–9, M13–15",
+      "timing_en": "",
+      "lead": "LPR",
+      "support": "DA, CT, PLCT"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.2.1",
+      "task_vi": "Xây dựng module V0.1, thí điểm với 30–50 sinh viên, mini LMS với video AI và H5P",
+      "task_en": "Build module V0.1, pilot with 30–50 students, mini LMS with AI video and H5P",
+      "output_vi": "Chương trình, slide, video, câu hỏi, gói H5P",
+      "output_en": "Curriculum, slides, videos, quizzes, H5P package",
+      "timing_vi": "T2–6\nM2–6",
+      "timing_en": "",
+      "lead": "PLCT",
+      "support": "CT, IT, LPR"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.2.2",
+      "task_vi": "2 đợt tập huấn lại toàn trường tại mỗi trường, thành viên nòng cốt làm giảng viên",
+      "task_en": "2 college-wide re-training rounds per college, core members as lecturers",
+      "output_vi": "200–300 sinh viên; biên bản đánh giá",
+      "output_en": "200–300 students; evaluation minutes",
+      "timing_vi": "T11, T14\nM11, M14",
+      "timing_en": "",
+      "lead": "PLCT",
+      "support": "CT, CLB, IT"
+    },
+    {
+      "category_vi": "Mục tiêu 3 – Trường CĐYT là trung tâm đào tạo",
+      "category_en": "Objective 3 – Medical colleges as training hubs",
+      "code": "3.2.3",
+      "task_vi": "Nộp hồ sơ thẩm định CME (cơ chế hậu kiểm); trường cam kết đưa vào kế hoạch 2028–2029",
+      "task_en": "Submit CME appraisal dossier (post-audit); colleges commit to 2028–2029 plans",
+      "output_vi": "Chứng nhận thẩm định; 2 thư cam kết",
+      "output_en": "Appraisal certificate; 2 commitment letters",
+      "timing_vi": "T10–15\nM10–15",
+      "timing_en": "",
+      "lead": "PLCT",
+      "support": "CT, PL, LPR"
+    },
+    {
+      "category_vi": "Mục tiêu 4 – Thí điểm 'Xã không khói thuốc'",
+      "category_en": "Objective 4 – Smoke-free Commune pilot",
+      "code": "4.1.1",
+      "task_vi": "Chọn 2 xã lớn (1/tỉnh), Trạm Y tế ký MOU, lập nhóm xã 3 người",
+      "task_en": "Select 2 large communes (1/province), MOU with the station, set up 3-person commune teams",
+      "output_vi": "2 MOU; 2 nhóm xã",
+      "output_en": "2 MOUs; 2 commune teams",
+      "timing_vi": "T5–6\nM5–6",
+      "timing_en": "",
+      "lead": "LPR",
+      "support": "PL, PLCT, COM"
+    },
+    {
+      "category_vi": "Mục tiêu 4 – Thí điểm 'Xã không khói thuốc'",
+      "category_en": "Objective 4 – Smoke-free Commune pilot",
+      "code": "4.1.2",
+      "task_vi": "CLB chia sẻ dữ liệu hằng tháng với Trạm Y tế xã",
+      "task_en": "Clubs share monitoring data with the stations monthly",
+      "output_vi": "2 báo cáo chia sẻ dữ liệu",
+      "output_en": "2 data-sharing reports",
+      "timing_vi": "T7–18\nM7–18",
+      "timing_en": "",
+      "lead": "CT",
+      "support": "CLB, DA, COM"
+    },
+    {
+      "category_vi": "Mục tiêu 4 – Thí điểm 'Xã không khói thuốc'",
+      "category_en": "Objective 4 – Smoke-free Commune pilot",
+      "code": "4.1.3",
+      "task_vi": "Tập huấn lại nhóm xã (2 buổi/xã): module CME, tư vấn sản phẩm thuốc lá mới, truyền thông cộng đồng",
+      "task_en": "Re-train commune teams (2 sessions/commune): CME module, counselling, community communication",
+      "output_vi": "6 cán bộ xã được tập huấn",
+      "output_en": "6 commune team members re-trained",
+      "timing_vi": "T8, T12\nM8, M12",
+      "timing_en": "",
+      "lead": "LPR",
+      "support": "CT, CLB, COM"
+    },
+    {
+      "category_vi": "Mục tiêu 4 – Thí điểm 'Xã không khói thuốc'",
+      "category_en": "Objective 4 – Smoke-free Commune pilot",
+      "code": "4.1.4",
+      "task_vi": "Bản đồ 'Xã không khói thuốc' và kế hoạch hành động của Trạm Y tế theo NQ 72",
+      "task_en": "'Smoke-free Commune' maps and health-station action plans under Resolution 72",
+      "output_vi": "2 bản đồ; 2 kế hoạch hành động",
+      "output_en": "2 maps; 2 action plans",
+      "timing_vi": "T10–18\nM10–18",
+      "timing_en": "",
+      "lead": "COM",
+      "support": "LPR, CT"
+    }
+  ],
+  "milestones": [
+    {
+      "month": "T1 (04/2027)",
+      "vi": "Họp khởi động; kế hoạch chi tiết và kế hoạch quản lý dữ liệu được duyệt; giải ngân đợt 1; xuống tỉnh: chốt nhân sự, ra mắt 2 CLB, tuyển 15–20 thành viên, đào tạo 2 ngày + hiệu chuẩn",
+      "en": "Kick-off; work plan and data management plan approved; tranche 1; provincial visits: teams confirmed, 2 clubs launched, 15–20 members, 2-day training + calibration"
+    },
+    {
+      "month": "T3 (06/2027)",
+      "vi": "Hệ thống sẵn sàng (MVP, Track 1, codebook, SOP, NAS, LMS)",
+      "en": "System ready (MVP, Track 1, codebook, SOP, NAS, LMS)"
+    },
+    {
+      "month": "T4 (07/2027)",
+      "vi": "Bắt đầu thu thập tự động hằng đêm; nhóm trường bắt đầu hợp đồng",
+      "en": "Nightly collection starts; college team contracts start"
+    },
+    {
+      "month": "T6 (09/2027)",
+      "vi": "Vòng phân tích 1 (nền); 2 họp liên tịch tại tỉnh; module V0.1 thí điểm; chọn xã và ký MOU; báo cáo 6 tháng",
+      "en": "Analysis round 1 (baseline); 2 provincial joint meetings; module V0.1 piloted; communes selected and MOUs; 6-month report"
+    },
+    {
+      "month": "T7 (10/2027)",
+      "vi": "Bản tin tháng đầu tiên gửi VADP; bắt đầu chia sẻ dữ liệu với Trạm Y tế; giải ngân đợt 2",
+      "en": "First monthly bulletin to VADP; data sharing with stations starts; tranche 2"
+    },
+    {
+      "month": "T8 (11/2027)",
+      "vi": "Tập huấn lại nhóm xã – buổi 1",
+      "en": "Commune team re-training – session 1"
+    },
+    {
+      "month": "T9 (12/2027)",
+      "vi": "Rà soát giữa kỳ",
+      "en": "Mid-term review"
+    },
+    {
+      "month": "T10 (01/2028)",
+      "vi": "Vòng phân tích 2; bắt đầu hồ sơ CME; bắt đầu bản đồ và kế hoạch hành động xã",
+      "en": "Analysis round 2; CME dossier starts; commune maps and action plans start"
+    },
+    {
+      "month": "T11 (02/2028)",
+      "vi": "Tập huấn lại toàn trường – đợt 1",
+      "en": "College-wide re-training – round 1"
+    },
+    {
+      "month": "T12 (03/2028)",
+      "vi": "2 họp liên tịch tại tỉnh; tập huấn lại nhóm xã – buổi 2; báo cáo giữa kỳ (giải ngân đợt 3 tháng 13)",
+      "en": "2 provincial joint meetings; commune re-training – session 2; mid-term report (tranche 3 in month 13)"
+    },
+    {
+      "month": "T14 (05/2028)",
+      "vi": "Vòng phân tích 3; tập huấn lại toàn trường – đợt 2",
+      "en": "Analysis round 3; college-wide re-training – round 2"
+    },
+    {
+      "month": "T15 (06/2028)",
+      "vi": "Hoàn tất hồ sơ thẩm định CME",
+      "en": "CME appraisal dossier completed"
+    },
+    {
+      "month": "T18 (09/2028)",
+      "vi": "Vòng phân tích 4; đủ 12 bản tin; 10 câu chuyện, 2 tóm tắt chính sách, bộ công cụ; hội thảo quốc gia + họp báo; họp tổng kết và bàn giao; 2 bản đồ + 2 kế hoạch hành động; đánh giá chất lượng dữ liệu cuối kỳ",
+      "en": "Analysis round 4; 12 bulletins completed; 10 stories, 2 policy briefs, toolkit; national workshop + media briefing; final review and handover; 2 maps + 2 action plans; final data-quality audit"
+    },
+    {
+      "month": "Sau T18 / After M18",
+      "vi": "Sau tháng 18: báo cáo tổng kết, kiểm toán tài chính độc lập, giải ngân đợt 4 (giữ lại)",
+      "en": "After month 18: final report, independent financial audit, tranche 4 (retention)"
+    }
+  ]
+}
