@@ -1,4 +1,5 @@
 <script setup>
+import { annotateHtml } from '../acronyms.js'
 const kpis = [
   { label: 'Tổng ngân sách', value: '120.000 USD', sub: '~3.120 triệu VNĐ (26.000 đ/USD) · 0% gián tiếp' },
   { label: 'Thời gian triển khai', value: '18 tháng', sub: '04/2027 – 09/2028 (6 quý · 4 đợt giải ngân)' },
@@ -68,7 +69,7 @@ const objectives = [
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-kpi-grid">
       <div v-for="k in kpis" :key="k.label" class="vpha-kpi-card">
         <div class="vpha-kpi-label">{{ k.label }}</div>
@@ -83,7 +84,7 @@ const objectives = [
         <h4>{{ t.tier }}</h4>
         <div style="margin-bottom:8px;"><span class="vpha-badge">{{ t.lead }}</span></div>
         <ul>
-          <li v-for="pt in t.points" :key="pt">{{ pt }}</li>
+          <li v-for="pt in t.points" :key="pt" v-html="annotateHtml(pt)"></li>
         </ul>
       </div>
     </div>
@@ -95,8 +96,8 @@ const objectives = [
           <span class="vpha-badge">{{ o.code }}</span>
           <a :href="o.link" style="font-size:12.5px; font-weight:600;">Xem hoạt động →</a>
         </div>
-        <div style="font-weight:700; font-size:15px; margin-bottom:6px;">{{ o.title }}</div>
-        <div style="font-size:13.5px; color:var(--vp-c-text-2); line-height:1.55;">{{ o.desc }}</div>
+        <div style="font-weight:700; font-size:15px; margin-bottom:6px;" v-html="annotateHtml(o.title)"></div>
+        <div style="font-size:13.5px; color:var(--vp-c-text-2); line-height:1.55;" v-html="annotateHtml(o.desc)"></div>
       </div>
     </div>
   </div>

@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import doc3 from '../../../data/doc3.json'
+import { annotateHtml } from '../acronyms.js'
 
 const filterTag = ref('ALL')
 
@@ -33,7 +34,7 @@ const allTags = ['ALL', 'Giải ngân', 'Họp liên tịch', 'Vòng phân tích
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-toolbar">
       <div class="vpha-pill-row">
         <button v-for="tg in allTags" :key="tg" class="vpha-pill"
@@ -56,7 +57,7 @@ const allTags = ['ALL', 'Giải ngân', 'Họp liên tịch', 'Vòng phân tích
             </span>
           </div>
         </div>
-        <div style="font-size:14px; line-height:1.55;">{{ m.vi }}</div>
+        <div style="font-size:14px; line-height:1.55;" v-html="annotateHtml(m.vi)"></div>
       </div>
     </div>
   </div>

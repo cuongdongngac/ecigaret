@@ -1,3 +1,4 @@
+import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import './custom.css'
 import ExecutiveSnapshot from './components/ExecutiveSnapshot.vue'
@@ -9,9 +10,15 @@ import TaskMatrix from './components/TaskMatrix.vue'
 import MilestoneStepper from './components/MilestoneStepper.vue'
 import PersonnelOverview from './components/PersonnelOverview.vue'
 import AcronymGlossary from './components/AcronymGlossary.vue'
+import AcronymTooltips from './components/AcronymTooltips.vue'
 
 export default {
   extends: DefaultTheme,
+  Layout() {
+    return h(DefaultTheme.Layout, null, {
+      'layout-bottom': () => h(AcronymTooltips)
+    })
+  },
   enhanceApp({ app }) {
     app.component('ExecutiveSnapshot', ExecutiveSnapshot)
     app.component('BudgetSummaryDashboard', BudgetSummaryDashboard)

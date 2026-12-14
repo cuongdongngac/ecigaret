@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import doc3 from '../../../data/doc3.json'
+import { annotateHtml } from '../acronyms.js'
 
 const query = ref('')
 const roleFilter = ref('ALL')
@@ -57,7 +58,7 @@ const filteredTasks = computed(() => {
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-toolbar" style="flex-direction:column; align-items:stretch;">
       <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
         <input v-model="query" class="vpha-input" type="search" placeholder="Tìm nhiệm vụ (VD: CME, NAS, VADP, MOU, T12, hội thảo...)" />
@@ -108,11 +109,11 @@ const filteredTasks = computed(() => {
             </tr>
             <tr>
               <td class="vpha-center"><strong>{{ t.code }}</strong></td>
-              <td>{{ t.task_vi }}</td>
-              <td>{{ t.output_vi }}</td>
+              <td v-html="annotateHtml(t.task_vi)"></td>
+              <td v-html="annotateHtml(t.output_vi)"></td>
               <td style="white-space:nowrap;"><strong>{{ t.timing_vi }}</strong></td>
-              <td class="vpha-center"><span class="vpha-badge">{{ t.lead }}</span></td>
-              <td style="font-size:12.5px;">{{ cleanSupport(t.support) }}</td>
+              <td class="vpha-center"><span class="vpha-badge" v-html="annotateHtml(t.lead)"></span></td>
+              <td style="font-size:12.5px;" v-html="annotateHtml(cleanSupport(t.support))"></td>
             </tr>
           </template>
         </tbody>

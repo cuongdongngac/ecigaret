@@ -31,7 +31,7 @@ const filtered = computed(() => {
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-toolbar" style="flex-direction:column; align-items:stretch;">
       <input v-model="query" class="vpha-input" type="search"
              placeholder="Gõ nhanh chữ viết tắt bất kỳ (VD: H5P, PLCT, LPR, FTTH, SHA256, RAID1, ITS, TAPS, TTĐT...)" />

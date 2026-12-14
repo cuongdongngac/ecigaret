@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import doc3 from '../../../data/doc3.json'
+import { annotateHtml } from '../acronyms.js'
 
 const selectedId = ref('2.1') // 'ALL' or '2.1'..'2.10'
 
@@ -37,7 +38,7 @@ const shortLabels = {
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-toolbar" style="flex-direction:column; align-items:stretch;">
       <span style="font-size:13.5px; font-weight:700;">Chọn vị trí:</span>
       <div class="vpha-pill-row">
@@ -62,7 +63,7 @@ const shortLabels = {
           <tbody>
             <tr v-for="f in jd.fields" :key="f.label_vi">
               <td><strong>{{ f.label_vi }}</strong></td>
-              <td style="white-space:pre-line; line-height:1.58;">{{ cleanVi(f.vi) }}</td>
+              <td style="white-space:pre-line; line-height:1.58;" v-html="annotateHtml(cleanVi(f.vi))"></td>
             </tr>
           </tbody>
         </table>

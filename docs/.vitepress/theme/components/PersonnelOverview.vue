@@ -1,5 +1,6 @@
 <script setup>
 import doc3 from '../../../data/doc3.json'
+import { annotateHtml } from '../acronyms.js'
 
 function cleanVi(s) {
   return (s || '').replace(/\s*\(To be identified\)/gi, '').trim()
@@ -7,7 +8,7 @@ function cleanVi(s) {
 </script>
 
 <template>
-  <div class="vpha-table-wrap">
+  <div class="vpha-table-wrap" data-vpha-vue>
     <table class="vpha-table">
       <thead>
         <tr>
@@ -26,8 +27,8 @@ function cleanVi(s) {
           </tr>
           <tr>
             <td class="vpha-center"><strong>{{ p.no }}</strong></td>
-            <td><strong>{{ p.title_vi }}</strong></td>
-            <td>{{ cleanVi(p.name_vi) }}</td>
+            <td><strong v-html="annotateHtml(p.title_vi)"></strong></td>
+            <td v-html="annotateHtml(cleanVi(p.name_vi))"></td>
             <td>{{ p.effort_vi }}</td>
             <td class="vpha-num"><strong>{{ p.budget }}</strong></td>
             <td class="vpha-center">

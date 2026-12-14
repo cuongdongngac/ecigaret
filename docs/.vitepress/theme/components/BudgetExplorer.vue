@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import budget from '../../../data/budget.json'
+import { annotateHtml } from '../acronyms.js'
 
 const query = ref('')
 const selectedGroup = ref('ALL')
@@ -46,7 +47,7 @@ const totalMatchedItems = computed(() =>
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-toolbar">
       <input v-model="query" class="vpha-input" type="search" placeholder="Tìm nhanh hạng mục (VD: NAS, LMS, Apify, Hội thảo, CME, Đồng Tháp...)" />
       <select v-model="selectedGroup" class="vpha-select">
@@ -104,7 +105,7 @@ const totalMatchedItems = computed(() =>
             </tr>
             <tr v-for="it in g.items" :key="it.code">
               <td class="vpha-center"><strong>{{ it.code }}</strong></td>
-              <td>{{ it.name }}</td>
+              <td v-html="annotateHtml(it.name)"></td>
               <td class="vpha-center">{{ it.unit }}</td>
               <td class="vpha-num">{{ it.qty.toFixed(1) }}</td>
               <td class="vpha-num">{{ it.unit_price.toLocaleString('en-US') }}</td>
@@ -113,7 +114,7 @@ const totalMatchedItems = computed(() =>
                   :style="selectedQuarter !== 'ALL' && Number(selectedQuarter) === qi ? 'background:var(--vpha-gold-bg); font-weight:700;' : ''">
                 {{ fmt(qv) }}
               </td>
-              <td style="font-size:12px; color:var(--vp-c-text-2);">{{ it.note }}</td>
+              <td style="font-size:12px; color:var(--vp-c-text-2);" v-html="annotateHtml(it.note)"></td>
             </tr>
           </template>
           <tr v-if="selectedGroup === 'ALL' && selectedQuarter === 'ALL' && !query" class="group-row">

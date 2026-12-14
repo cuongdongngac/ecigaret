@@ -1,6 +1,7 @@
 <script setup>
 import { ref } from 'vue'
 import budget from '../../../data/budget.json'
+import { annotateHtml } from '../acronyms.js'
 
 const currency = ref('USD') // 'USD' | 'VND'
 const fx = budget.fx_rate
@@ -30,7 +31,7 @@ function fmtMoneyLabel(usd) {
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div class="vpha-kpi-grid">
       <div class="vpha-kpi-card">
         <div class="vpha-kpi-label">Tổng ngân sách (Trần)</div>
@@ -108,7 +109,7 @@ function fmtMoneyLabel(usd) {
         <tbody>
           <tr v-for="r in budget.summary" :key="r.name" :class="{ 'total-row': r.is_total }">
             <td class="vpha-center"><strong>{{ r.code }}</strong></td>
-            <td>{{ r.name }}</td>
+            <td v-html="annotateHtml(r.name)"></td>
             <td class="vpha-num"><strong>{{ fmtMoney(r.total_usd) }}</strong></td>
             <td class="vpha-num">{{ r.share_pct.toFixed(1) }}%</td>
             <td v-for="(qv, qi) in r.quarters" :key="qi" class="vpha-num">{{ fmtMoney(qv) }}</td>

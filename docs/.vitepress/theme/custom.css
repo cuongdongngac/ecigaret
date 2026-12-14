@@ -296,3 +296,66 @@
   text-align: center;
   line-height: 1.2;
 }
+
+/* Acronym hover/tap tooltips */
+abbr.vpha-abbr {
+  text-decoration: none;
+  border-bottom: 1.5px dotted var(--vp-c-brand-2);
+  cursor: help;
+  border-radius: 2px;
+  transition: background-color 0.12s ease;
+}
+
+abbr.vpha-abbr:hover,
+abbr.vpha-abbr:focus {
+  background-color: var(--vp-c-brand-soft);
+  outline: none;
+}
+
+.vpha-badge abbr.vpha-abbr {
+  border-bottom-color: currentColor;
+}
+
+.vpha-tooltip-box {
+  position: fixed;
+  z-index: 9999;
+  width: min(340px, calc(100vw - 24px));
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.22);
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.vpha-tooltip-head {
+  background: #1f4e78;
+  color: #ffffff;
+  padding: 8px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.vpha-tooltip-code {
+  font-weight: 800;
+  font-size: 13.5px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.vpha-tooltip-full {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.96;
+}
+
+.vpha-tooltip-body {
+  padding: 10px 12px;
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--vp-c-text-1);
+}

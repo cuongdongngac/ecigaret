@@ -1,9 +1,10 @@
 <script setup>
 import budget from '../../../data/budget.json'
+import { annotateHtml } from '../acronyms.js'
 </script>
 
 <template>
-  <div>
+  <div data-vpha-vue>
     <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:14px; margin:16px 0 22px;">
       <div v-for="(d, idx) in budget.disbursements" :key="d.tranche" class="vpha-card"
            :style="idx === 3 ? 'border-top: 3px solid var(--vpha-gold-border);' : 'border-top: 3px solid var(--vp-c-brand-1);'">
