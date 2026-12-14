@@ -8,6 +8,7 @@ import JobDescriptions from './components/JobDescriptions.vue'
 import TaskMatrix from './components/TaskMatrix.vue'
 import MilestoneStepper from './components/MilestoneStepper.vue'
 import PersonnelOverview from './components/PersonnelOverview.vue'
+import AcronymGlossary from './components/AcronymGlossary.vue'
 
 export default {
   extends: DefaultTheme,
@@ -20,5 +21,6 @@ export default {
     app.component('TaskMatrix', TaskMatrix)
     app.component('MilestoneStepper', MilestoneStepper)
     app.component('PersonnelOverview', PersonnelOverview)
+    app.component('AcronymGlossary', AcronymGlossary)
   }
 }

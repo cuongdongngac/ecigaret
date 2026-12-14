@@ -1,0 +1,387 @@
+[
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "IT",
+    "full": "Information Technology",
+    "meaning": "Công nghệ thông tin (trong dự án: nhóm kỹ thuật xây dựng và vận hành hệ thống)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "NAS",
+    "full": "Network Attached Storage",
+    "meaning": "Thiết bị lưu trữ gắn mạng đặt tại VPHA (Synology DS923+), lưu dữ liệu tuân thủ trong nước theo Nghị định 13/2023 và chạy LMS."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "LMS",
+    "full": "Learning Management System",
+    "meaning": "Hệ thống quản lý học tập trực tuyến (cài WordPress + Tutor LMS trên NAS) để giảng dạy, cập nhật bài giảng và kiểm tra."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "H5P",
+    "full": "HTML5 Package",
+    "meaning": "Định dạng mã nguồn mở tạo bài học tương tác (video có câu hỏi, tình huống mô phỏng) để các trường CĐYT khác dùng lại được."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "MVP",
+    "full": "Minimum Viable Product",
+    "meaning": "Phiên bản sản phẩm tối thiểu đã chạy được (hệ thống 3 lớp VPHA đã xây dựng sẵn và đang thu thập dữ liệu nền)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "SOP",
+    "full": "Standard Operating Procedure",
+    "meaning": "Quy trình thao tác chuẩn (cho 3 bước: Trinh sát → Phê duyệt → Thu thập chính thức)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "SHA256",
+    "full": "Secure Hash Algorithm 256-bit",
+    "meaning": "Thuật toán mã hóa băm một chiều (không giải mã ngược được) dùng để ẩn danh tên tài khoản ngay khi dữ liệu đi vào hệ thống."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "AI",
+    "full": "Artificial Intelligence",
+    "meaning": "Trí tuệ nhân tạo (dùng hỗ trợ tạo video bài giảng, giọng đọc tiếng Việt và tình huống mô phỏng cho LMS)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "RAID1",
+    "full": "Redundant Array of Independent Disks – Level 1",
+    "meaning": "Cơ chế ghi song song (soi gương) trên cặp ổ cứng NAS: nếu hỏng 1 ổ, dữ liệu vẫn còn nguyên vẹn trên ổ còn lại."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "UPS",
+    "full": "Uninterruptible Power Supply",
+    "meaning": "Bộ lưu điện dự phòng (1500VA) giúp NAS không bị sập nguồn đột ngột khi mất điện, tránh hỏng ổ cứng và mất dữ liệu."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "FTTH",
+    "full": "Fiber To The Home",
+    "meaning": "Đường truyền Internet cáp quang doanh nghiệp có địa chỉ IP tĩnh để phục vụ LMS và video đào tạo đặt trên NAS."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "IP",
+    "full": "Internet Protocol (Static IP)",
+    "meaning": "Địa chỉ định danh cố định của đường truyền mạng (IP tĩnh) giúp các trường và học viên truy cập ổn định vào hệ thống LMS."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "SSL",
+    "full": "Secure Sockets Layer",
+    "meaning": "Chứng chỉ bảo mật mã hóa kết nối web (HTTPS) giúp dữ liệu truyền giữa người dùng và máy chủ được an toàn."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "VPN",
+    "full": "Virtual Private Network",
+    "meaning": "Mạng riêng ảo — đường hầm mã hóa để cán bộ dự án truy cập an toàn từ xa vào thiết bị NAS đặt tại VPHA."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "HDD / RAM",
+    "full": "Hard Disk Drive / Random Access Memory",
+    "meaning": "Ổ đĩa cứng lưu trữ (4×8TB + ổ sao lưu) và Bộ nhớ tạm (nâng lên 16GB) của thiết bị NAS."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "URL",
+    "full": "Uniform Resource Locator",
+    "meaning": "Đường dẫn (link) trực tiếp tới bài đăng công khai đã kiểm chứng gửi kèm trong bản tin cho Cục Phòng bệnh."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "MP4",
+    "full": "MPEG-4 Part 14",
+    "meaning": "Định dạng tệp video phổ biến cho các bài giảng trên LMS (phát mượt trên cả điện thoại và máy tính)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "eCDS",
+    "full": "electronic Communicable Disease Surveillance",
+    "meaning": "Hệ thống báo cáo giám sát bệnh truyền nhiễm điện tử của Bộ Y tế (nêu trong phần kinh nghiệm dự án sốt rét trước đây của VPHA)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Apify / Supabase / Vercel",
+    "full": "3 lớp công cụ đám mây của hệ thống",
+    "meaning": "Apify = công cụ quét dữ liệu công khai tự động; Supabase = cơ sở dữ liệu trung tâm (máy chủ Singapore); Vercel = nơi chạy giao diện bảng điều khiển (dashboard)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Track 1 / Track 2",
+    "full": "Fixed Core List / Adaptive Weekly List",
+    "meaning": "Track 1 = 20 từ khóa cố định giữ nguyên suốt 18 tháng để so sánh xu hướng; Track 2 = danh sách từ khóa/tiếng lóng mới bổ sung hằng tuần."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Codebook / Uptime",
+    "full": "Bộ quy tắc mã hóa / Thời gian hoạt động liên tục",
+    "meaning": "Codebook = bộ tiêu chí phân loại bài đăng ('ba tiêu chí': hình ảnh – lời văn – giao dịch); Uptime ≥95% = hệ thống chạy ổn định tối thiểu 95% thời gian."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "PL",
+    "full": "Project Leader (also Project Manager)",
+    "meaning": "Trưởng dự án kiêm Quản lý dự án (GS.TS. Lê Vũ Anh – Chủ tịch VPHA)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "IT",
+    "full": "IT Lead / Data Engineer",
+    "meaning": "Trưởng nhóm IT / Kỹ sư dữ liệu (Phạm Việt Cường – nhóm trung ương VPHA)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "BIT",
+    "full": "Backup IT",
+    "meaning": "Cán bộ IT dự phòng (20% thời gian), hỗ trợ vận hành và thay thế khi Trưởng nhóm IT vắng."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "DA",
+    "full": "Data Analyst / Statistician",
+    "meaning": "Chuyên viên phân tích dữ liệu / Thống kê (phân tích xu hướng, chuỗi thời gian ITS, so sánh 2 tỉnh, làm bản tin)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "ACC",
+    "full": "Accounting and Administration Assistant",
+    "meaning": "Trợ lý kế toán và hành chính (kế toán VPHA kiêm nhiệm 30%, mở sổ riêng cho dự án, lo mua sắm và hậu cần)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "LPR",
+    "full": "Local Principal Researcher",
+    "meaning": "Nghiên cứu viên chính địa phương tại 2 tỉnh (TS. Trần Quang Trung ở Hưng Yên; TS. Nguyễn Công Cừu ở Đồng Tháp)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "PLCT",
+    "full": "Provincial Lead for Communication and Training",
+    "meaning": "Phụ trách Truyền thông và Đào tạo cấp tỉnh — chính là 2 Hiệu trưởng trường CĐYT (TS. Nguyễn Thu Dung và BSCKII Nguyễn Tấn Hưng)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "CT",
+    "full": "College Team",
+    "meaning": "Nhóm trường (3 người/trường: 1 giảng viên chính, 1 cán bộ truyền thông, 1 nhân viên hỗ trợ)."
+  },
+  {
+    "group": "roles",
+    "groupLabel": "2. Mã vị trí nhân sự trong Ma trận nhiệm vụ (Tiếng Anh)",
+    "abbr": "COM",
+    "full": "Commune Team",
+    "meaning": "Nhóm xã thí điểm (3 người/xã tại Trạm Y tế: 1 bác sĩ, 1 điều dưỡng, 1 nhân viên y tế thôn bản)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "VPHA",
+    "full": "Viet Nam Public Health Association",
+    "meaning": "Hội Y tế Công cộng Việt Nam — đơn vị đề xuất và chủ trì dự án."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "CTFK",
+    "full": "Campaign for Tobacco-Free Kids",
+    "meaning": "Tổ chức Chiến dịch vì Trẻ em Không thuốc lá (đơn vị tài trợ dự kiến)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "VADP",
+    "full": "Viet Nam Administration of Disease Prevention",
+    "meaning": "Cục Phòng bệnh, Bộ Y tế — đối tác kỹ thuật chính, đơn vị nhận bản tin/cảnh báo sớm và thẩm định module CME."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "CME",
+    "full": "Continuing Medical Education",
+    "meaning": "Đào tạo y khoa liên tục / Chứng chỉ đào tạo liên tục (cơ chế hậu kiểm hiện hành)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "TOT",
+    "full": "Training of Trainers",
+    "meaning": "Đào tạo giảng viên nguồn (15–20 thành viên nòng cốt CLB được huấn luyện để đi tập huấn lại cho 200–300 sinh viên)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "MOU",
+    "full": "Memorandum of Understanding",
+    "meaning": "Biên bản ghi nhớ hợp tác (ký với 2 Trạm Y tế xã thí điểm 'Xã không khói thuốc')."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "IEC",
+    "full": "Information, Education and Communication",
+    "meaning": "Tài liệu Thông tin – Giáo dục – Truyền thông (băng rôn, áp phích, thông điệp phản bác cho giới trẻ và Trạm Y tế xã)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "TAPS",
+    "full": "Tobacco Advertising, Promotion and Sponsorship",
+    "meaning": "Quảng cáo, khuyến mại và tài trợ thuốc lá."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "ITS",
+    "full": "Interrupted Time Series",
+    "meaning": "Phân tích chuỗi thời gian ngắt quãng — phương pháp thống kê theo dõi xu hướng trước và sau từng mốc chính sách (NQ 173, NĐ 371, NĐ 90, Luật sửa đổi 01/7/2027)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "SMART",
+    "full": "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "meaning": "Tiêu chí thiết kế mục tiêu dự án: Cụ thể, Đo lường được, Khả thi, Phù hợp và Có thời hạn."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "EC / HTP",
+    "full": "E-cigarette / Heated Tobacco Product",
+    "meaning": "Thuốc lá điện tử (TLĐT) / Thuốc lá nung nóng (TLNN)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "PHC / CHS",
+    "full": "Primary Health Care / Commune Health Station",
+    "meaning": "Chăm sóc sức khỏe ban đầu (CSSKBĐ) / Trạm Y tế xã (TYT)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "CDC",
+    "full": "Center for Disease Control",
+    "meaning": "Trung tâm Kiểm soát bệnh tật tuyến tỉnh (Hưng Yên và Đồng Tháp)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "WHO / WFPHA",
+    "full": "World Health Organization / World Federation of Public Health Associations",
+    "meaning": "Tổ chức Y tế Thế giới / Liên đoàn các Hội Y tế Công cộng Thế giới (VPHA là thành viên)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "UNOPS / PSP",
+    "full": "UN Office for Project Services / Private Sector Providers",
+    "meaning": "Văn phòng Dịch vụ Dự án Liên Hợp Quốc / Cơ sở y tế tư nhân (nêu trong các dự án loại trừ sốt rét VPHA đã thực hiện)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "Q1 – Q6 / USD",
+    "full": "Quarter 1–6 / United States Dollar",
+    "meaning": "6 quý thực hiện dự án (Q1: 04–06/2027 đến Q6: 07–09/2028) / Đô la Mỹ (tỷ giá giả định 26.000 VNĐ/USD)."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "TLĐT / TLNN",
+    "full": "Thuốc lá điện tử / Thuốc lá nung nóng",
+    "meaning": "Hai nhóm sản phẩm thuốc lá mới bị cấm theo Nghị quyết 173/2024/QH15."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "CĐYT / TTĐT",
+    "full": "Cao đẳng Y tế / Trung tâm Đào tạo",
+    "meaning": "Trường CĐYT tỉnh (Thái Bình và Đồng Tháp) giữ vai trò Trung tâm Đào tạo nhân lực y tế của tỉnh."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "PCTHTL",
+    "full": "Phòng chống tác hại thuốc lá",
+    "meaning": "Lĩnh vực trọng tâm của dự án và tên 2 Câu lạc bộ sinh viên thành lập mới."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "CSSKBĐ / TYT",
+    "full": "Chăm sóc sức khỏe ban đầu / Trạm Y tế xã",
+    "meaning": "Nguyên tắc chỉ đạo ở cấp xã theo Nghị quyết 72-NQ/TW và 2 Trạm Y tế xã thí điểm."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "CLB",
+    "full": "Câu lạc bộ",
+    "meaning": "2 Câu lạc bộ Phòng chống tác hại thuốc lá mới tại CĐYT Thái Bình và CĐYT Đồng Tháp (15–20 sinh viên nòng cốt)."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "KHCN&ĐT",
+    "full": "Cục Khoa học công nghệ và Đào tạo (Bộ Y tế)",
+    "meaning": "Đơn vị thuộc Bộ Y tế phối hợp thẩm định điều kiện cấp chứng chỉ CME theo cơ chế hậu kiểm."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "NQ / NĐ / QH15",
+    "full": "Nghị quyết / Nghị định / Quốc hội khóa XV",
+    "meaning": "Các văn bản pháp lý nền tảng: NQ 173/2024/QH15, NQ 72-NQ/TW, NĐ 371/2025, NĐ 90/2026, NĐ 13/2023."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "NCV / YTCC",
+    "full": "Nghiên cứu viên / Y tế Công cộng",
+    "meaning": "Viết tắt thường dùng trong bảng nhân sự (NCV chính địa phương; Hội YTCC Việt Nam)."
+  },
+  {
+    "group": "vi",
+    "groupLabel": "4. Chữ viết tắt Tiếng Việt (Tra cứu bổ sung)",
+    "abbr": "T1 – T18",
+    "full": "Tháng 1 đến Tháng 18 của dự án",
+    "meaning": "T1 = 04/2027, T4 = 07/2027 (Luật sửa đổi có hiệu lực), T9 = 12/2027 (giữa kỳ), T18 = 09/2028 (tổng kết)."
+  }
+]

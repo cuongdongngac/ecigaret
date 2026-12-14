@@ -17,6 +17,7 @@ export default defineConfig({
       { text: 'Dự toán (120k)', link: '/du-toan/tong-quan' },
       { text: 'Nhân sự & Nhiệm vụ', link: '/nhan-su/nhiem-vu' },
       { text: 'Tiến độ 18T', link: '/tien-do' },
+      { text: 'Chữ viết tắt', link: '/chu-viet-tat' },
     ],
     sidebar: [
       {
@@ -24,6 +25,7 @@ export default defineConfig({
         items: [
           { text: 'Tổng quan dự án', link: '/' },
           { text: 'Tóm tắt trọng tâm', link: '/trinh-bay-nhanh' },
+          { text: 'Bảng chữ viết tắt (Tra cứu nhanh)', link: '/chu-viet-tat' },
           { text: 'Tiến độ & 14 mốc theo tháng', link: '/tien-do' },
         ]
       },
