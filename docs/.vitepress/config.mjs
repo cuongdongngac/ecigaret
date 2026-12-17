@@ -16,6 +16,7 @@ export default defineConfig({
       { text: 'Thuyết minh', link: '/thuyet-minh/tom-tat' },
       { text: 'Dự toán (120k)', link: '/du-toan/tong-quan' },
       { text: 'Nhân sự & Nhiệm vụ', link: '/nhan-su/nhiem-vu' },
+      { text: 'Đặc tả kỹ thuật', link: '/ky-thuat/kien-truc-quy-trinh' },
       { text: 'Tiến độ 18T', link: '/tien-do' },
       { text: 'Chữ viết tắt', link: '/chu-viet-tat' },
     ],
@@ -56,6 +57,15 @@ export default defineConfig({
           { text: 'Danh sách 10 vị trí nhân sự', link: '/nhan-su/tong-quan' },
           { text: 'Mô tả công việc (10 vị trí)', link: '/nhan-su/mo-ta-cong-viec' },
           { text: 'Ma trận 28 Nhiệm vụ', link: '/nhan-su/nhiem-vu' },
+        ]
+      },
+      {
+        text: 'Phần 4 · Đặc tả kỹ thuật hệ thống',
+        collapsed: false,
+        items: [
+          { text: 'Kiến trúc & Quy trình 7 khâu', link: '/ky-thuat/kien-truc-quy-trinh' },
+          { text: 'Sàng lọc AI, Chất lượng & Đầu ra', link: '/ky-thuat/sang-loc-du-lieu' },
+          { text: 'Bảo mật, Phân quyền & MVP', link: '/ky-thuat/bao-mat-quan-tri' },
         ]
       }
     ],

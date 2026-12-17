@@ -4,7 +4,7 @@ title: Tóm tắt trọng tâm
 
 # Tóm tắt trọng tâm đề xuất
 
-Tổng hợp 6 nội dung cốt lõi của hồ sơ đề xuất (Thuyết minh, Dự toán 120.000 USD, Nhân sự & Tiến độ 18 tháng), kèm liên kết tới bảng số liệu chi tiết và [Bảng tra cứu chữ viết tắt đầy đủ](/chu-viet-tat).
+Tổng hợp 6 nội dung cốt lõi của hồ sơ đề xuất (Thuyết minh, Dự toán 120.000 USD, Nhân sự, [Đặc tả kỹ thuật hệ thống](/ky-thuat/kien-truc-quy-trinh) & Tiến độ 18 tháng), kèm liên kết tới bảng số liệu chi tiết và [Bảng tra cứu chữ viết tắt đầy đủ](/chu-viet-tat).
 
 ## 1. Bối cảnh pháp lý & hệ thống y tế 2025–2027
 
@@ -63,4 +63,4 @@ Hội thảo quốc gia nửa ngày tại Hà Nội (buổi sáng, kết thúc t
 5. **Chính sách:** 6 cuộc họp liên tịch cùng Sở Y tế 2 tỉnh + Hồ sơ nhân rộng trình Bộ Y tế.
 6. **Cấp xã (Nghị quyết 72):** 2 xã lớn thí điểm *"Xã không khói thuốc"* (khoảng 32.000–72.000 dân hưởng lợi gián tiếp) kết nối giám sát số với chăm sóc sức khỏe ban đầu.
 
-👉 [Bảng chữ viết tắt (46 từ tiếng Anh + Tiếng Việt)](/chu-viet-tat) · [Ma trận 28 Nhiệm vụ](/nhan-su/nhiem-vu) · [Tiến độ 18 tháng & 14 mốc](/tien-do)
+👉 [Đặc tả kỹ thuật hệ thống (Kiến trúc, Sàng lọc AI, Bảo mật & MVP)](/ky-thuat/kien-truc-quy-trinh) · [Bảng chữ viết tắt (Anh + Việt)](/chu-viet-tat) · [Ma trận 28 Nhiệm vụ](/nhan-su/nhiem-vu) · [Tiến độ 18 tháng & 14 mốc](/tien-do)

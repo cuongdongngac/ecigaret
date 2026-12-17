@@ -5,8 +5,10 @@ import acronyms from '../../../data/acronyms.json'
 const query = ref('')
 const groupFilter = ref('EN_ALL') // 'EN_ALL' | 'ALL' | 'tech' | 'roles' | 'health' | 'vi'
 
+const enCount = acronyms.filter(item => item.group !== 'vi').length
+
 const tabs = [
-  { id: 'EN_ALL', label: 'Tất cả chữ tiếng Anh (46 mục)' },
+  { id: 'EN_ALL', label: `Tất cả chữ tiếng Anh (${enCount} mục)` },
   { id: 'tech', label: 'Công nghệ & Hạ tầng' },
   { id: 'roles', label: 'Mã vị trí (PL, LPR, PLCT...)' },
   { id: 'health', label: 'Y tế công cộng & Tổ chức' },

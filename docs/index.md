@@ -16,6 +16,9 @@ hero:
       text: Ma trận 28 Nhiệm vụ
       link: /nhan-su/nhiem-vu
     - theme: alt
+      text: Đặc tả kỹ thuật hệ thống
+      link: /ky-thuat/kien-truc-quy-trinh
+    - theme: alt
       text: Tiến độ 18 tháng
       link: /tien-do
 ---

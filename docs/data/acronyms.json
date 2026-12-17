@@ -53,7 +53,7 @@
     "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
     "abbr": "AI",
     "full": "Artificial Intelligence",
-    "meaning": "Trí tuệ nhân tạo (dùng hỗ trợ tạo video bài giảng, giọng đọc tiếng Việt và tình huống mô phỏng cho LMS)."
+    "meaning": "Trí tuệ nhân tạo: hỗ trợ sàng lọc sơ bộ văn bản đã che danh tính (<1 USD/tháng, người xác minh) và tạo video bài giảng, giọng đọc tiếng Việt cho LMS."
   },
   {
     "group": "tech",
@@ -145,6 +145,41 @@
     "abbr": "Codebook / Uptime",
     "full": "Bộ quy tắc mã hóa / Thời gian hoạt động liên tục",
     "meaning": "Codebook = bộ tiêu chí phân loại bài đăng ('ba tiêu chí': hình ảnh – lời văn – giao dịch); Uptime ≥95% = hệ thống chạy ổn định tối thiểu 95% thời gian."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "API / Adapter",
+    "full": "Application Programming Interface / Adapter Pattern",
+    "meaning": "API = cổng kết nối tự động tới dịch vụ thu thập/đo lường qua khóa có khóa trần chi phí; Adapter = lớp trung gian giúp thay thế từng công cụ độc lập khi cần dự phòng."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Social Fetch",
+    "full": "Dịch vụ đo tương tác theo đường dẫn bài viết",
+    "meaning": "Công cụ chuyên biệt đo lại lượt thích, bình luận, chia sẻ, lượt xem theo lịch bậc thang và 'nhiệt kế' từ khóa (~12–15 USD/tháng, có dự phòng Bright Data / Apify)."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "DISCOVERY / MEASURE / TREND",
+    "full": "3 loại lần chạy hệ thống (Phát hiện / Đo biến động / Nhiệt kế)",
+    "meaning": "DISCOVERY = Apify tìm bài mới hằng đêm; MEASURE = Social Fetch đo biến động bậc thang (Ngày 3/7/14/30); TREND = đo độ nóng từ khóa hằng tuần trên TikTok."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Cron / CSV",
+    "full": "Scheduled Cron Job / Comma-Separated Values",
+    "meaning": "Cron = cơ chế hẹn giờ chạy tự động hằng đêm (03:00 sáng); CSV = định dạng tệp dữ liệu bảng phẳng xuất cho R, Stata, SPSS và Excel."
+  },
+  {
+    "group": "tech",
+    "groupLabel": "1. Công nghệ, Dữ liệu & Hạ tầng (Tiếng Anh)",
+    "abbr": "Kappa",
+    "full": "Cohen's / Fleiss' Kappa (Hệ số đồng thuận)",
+    "meaning": "Chỉ số thống kê đo mức độ nhất quán giữa hai người chấm hoặc giữa AI và người sau khi trừ trùng khớp ngẫu nhiên (mục tiêu ≥0,61)."
   },
   {
     "group": "roles",
@@ -299,6 +334,20 @@
     "abbr": "CDC",
     "full": "Center for Disease Control",
     "meaning": "Trung tâm Kiểm soát bệnh tật tuyến tỉnh (Hưng Yên và Đồng Tháp)."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "M&E",
+    "full": "Monitoring and Evaluation",
+    "meaning": "Giám sát và Đánh giá — theo dõi việc thực thi lệnh cấm và đánh giá sự thích ứng của thị trường trực tuyến theo thời gian."
+  },
+  {
+    "group": "health",
+    "groupLabel": "3. Y tế công cộng, Chính sách & Tổ chức (Tiếng Anh)",
+    "abbr": "FCTC",
+    "full": "Framework Convention on Tobacco Control",
+    "meaning": "Công ước Khung về Kiểm soát Thuốc lá của WHO (Điều 13 quy định cấm quảng cáo, khuyến mại, tài trợ thuốc lá, bao gồm tiếp thị lối sống trá hình)."
   },
   {
     "group": "health",

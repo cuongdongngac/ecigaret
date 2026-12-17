@@ -11,6 +11,7 @@ import MilestoneStepper from './components/MilestoneStepper.vue'
 import PersonnelOverview from './components/PersonnelOverview.vue'
 import AcronymGlossary from './components/AcronymGlossary.vue'
 import AcronymTooltips from './components/AcronymTooltips.vue'
+import TechSystemOverview from './components/TechSystemOverview.vue'
 
 export default {
   extends: DefaultTheme,
@@ -29,5 +30,6 @@ export default {
     app.component('MilestoneStepper', MilestoneStepper)
     app.component('PersonnelOverview', PersonnelOverview)
     app.component('AcronymGlossary', AcronymGlossary)
+    app.component('TechSystemOverview', TechSystemOverview)
   }
 }

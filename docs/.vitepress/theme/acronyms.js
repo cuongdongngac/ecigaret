@@ -33,7 +33,7 @@ export const ACRONYM_MAP = {
   },
   AI: {
     full: 'Artificial Intelligence',
-    meaning: 'Trí tuệ nhân tạo (dùng hỗ trợ tạo video bài giảng, giọng đọc tiếng Việt và tình huống mô phỏng cho LMS).'
+    meaning: 'Trí tuệ nhân tạo: hỗ trợ sàng lọc sơ bộ văn bản đã che danh tính (<1 USD/tháng, người xác minh) và tạo video bài giảng/giọng đọc cho LMS.'
   },
   RAID1: {
     full: 'Redundant Array of Independent Disks – Level 1',
@@ -106,6 +106,42 @@ export const ACRONYM_MAP = {
   uptime: {
     full: 'System Uptime (Thời gian hoạt động liên tục)',
     meaning: 'Tỷ lệ thời gian hệ thống thu thập tự động vận hành ổn định không gián đoạn (mục tiêu ≥95%).'
+  },
+  API: {
+    full: 'Application Programming Interface',
+    meaning: 'Giao diện kết nối tự động giữa phần mềm VPHA với các dịch vụ thu thập/đo lường (Apify, Social Fetch) qua khóa có khóa trần chi phí.'
+  },
+  CSV: {
+    full: 'Comma-Separated Values',
+    meaning: 'Định dạng tệp dữ liệu dạng bảng phẳng tiêu chuẩn, mở trực tiếp trên Excel, R, Stata, SPSS để phân tích thống kê chuyên sâu.'
+  },
+  Cron: {
+    full: 'Scheduled Cron Job (Lịch chạy tự động)',
+    meaning: 'Cơ chế hẹn giờ tự động chạy quét bài, sàng lọc AI và đo biến động lúc 03:00 sáng hằng ngày (giờ Việt Nam) không cần thao tác thủ công.'
+  },
+  'Social Fetch': {
+    full: 'Social Fetch (Dịch vụ đo tương tác theo link)',
+    meaning: 'Dịch vụ chuyên biệt đo lại lượt thích, bình luận, chia sẻ, lượt xem theo lịch bậc thang và "nhiệt kế" từ khóa (~12–15 USD/tháng, có dự phòng).'
+  },
+  DISCOVERY: {
+    full: 'Discovery Run (Luồng phát hiện bài mới)',
+    meaning: 'Lần chạy hằng đêm bằng Apify theo danh mục hashtag đã duyệt để tìm bài đăng công khai mới và ghi nhận lần đo Ngày 0.'
+  },
+  MEASURE: {
+    full: 'Measurement Run (Luồng đo biến động)',
+    meaning: 'Lần chạy theo lịch bậc thang (Ngày 3, 7, 14, 30 và kiểm kê định kỳ) bằng Social Fetch để ghi chuỗi tương tác không ghi đè.'
+  },
+  TREND: {
+    full: 'Trend Run (Luồng nhiệt kế từ khóa)',
+    meaning: 'Lần chạy hằng tuần trên TikTok tại Việt Nam đo mức độ sôi động tương đối của từ khóa làm góc nhìn đối chiếu độc lập.'
+  },
+  Adapter: {
+    full: 'Adapter Pattern (Lớp kết nối thay thế được)',
+    meaning: 'Thiết kế tách riêng từng công cụ thu thập/đo lường: khi một nhà cung cấp đổi giá hoặc lỗi, có thể thay riêng khâu đó mà không gãy dữ liệu.'
+  },
+  Kappa: {
+    full: "Cohen's / Fleiss' Kappa (Hệ số đồng thuận)",
+    meaning: 'Chỉ số thống kê đo mức thống nhất giữa hai người chấm hoặc giữa AI và người sau khi trừ trùng khớp ngẫu nhiên (mục tiêu ≥0,61).'
   },
 
   // 2. Mã vị trí nhân sự (Tiếng Anh)
@@ -202,6 +238,14 @@ export const ACRONYM_MAP = {
   CDC: {
     full: 'Center for Disease Control',
     meaning: 'Trung tâm Kiểm soát bệnh tật tuyến tỉnh (Hưng Yên và Đồng Tháp).'
+  },
+  'M&E': {
+    full: 'Monitoring and Evaluation',
+    meaning: 'Giám sát và Đánh giá — theo dõi tiến độ thực thi lệnh cấm và đánh giá xu hướng thích ứng của thị trường theo thời gian.'
+  },
+  FCTC: {
+    full: 'Framework Convention on Tobacco Control',
+    meaning: 'Công ước Khung về Kiểm soát Thuốc lá của WHO (Điều 13 quy định cấm quảng cáo, khuyến mại và tài trợ thuốc lá, kể cả gián tiếp).'
   },
   WHO: {
     full: 'World Health Organization',

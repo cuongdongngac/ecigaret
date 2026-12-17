@@ -94,7 +94,10 @@ const objectives = [
       <div v-for="o in objectives" :key="o.code" class="vpha-card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
           <span class="vpha-badge">{{ o.code }}</span>
-          <a :href="o.link" style="font-size:12.5px; font-weight:600;">Xem hoạt động →</a>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <a v-if="o.code === 'Mục tiêu 1'" href="/ky-thuat/kien-truc-quy-trinh" style="font-size:12.5px; font-weight:600;">Đặc tả kỹ thuật →</a>
+            <a :href="o.link" style="font-size:12.5px; font-weight:600;">Xem hoạt động →</a>
+          </div>
         </div>
         <div style="font-weight:700; font-size:15px; margin-bottom:6px;" v-html="annotateHtml(o.title)"></div>
         <div style="font-size:13.5px; color:var(--vp-c-text-2); line-height:1.55;" v-html="annotateHtml(o.desc)"></div>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <rect width="1040" height="580" rx="12" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#718096"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="520" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1f4e78">
+    Quy trình vận hành 7 khâu — Mỗi khâu một trách nhiệm, một công cụ, một nhật ký chi phí
+  </text>
+
+  <!-- Row A: Keyword Governance -->
+  <text x="32" y="76" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#4a5568">A. QUẢN TRỊ DANH MỤC TỪ KHÓA (CON NGƯỜI QUYẾT ĐỊNH)</text>
+  <g>
+    <rect x="32" y="88" width="285" height="114" rx="10" fill="#fff8dc" stroke="#d69e2e" stroke-width="1.5"/>
+    <text x="48" y="114" font-size="15.5" font-weight="700" fill="#744210">1. Trinh sát từ khóa (Track 2)</text>
+    <text x="48" y="136" font-size="13.5" fill="#2d3748">CLB sinh viên &amp; Nhóm tỉnh · Quét thử</text>
+    <text x="48" y="156" font-size="13.5" fill="#2d3748">Phát hiện tiếng lóng, mã hóa mới</text>
+    <text x="48" y="176" font-size="13" font-weight="600" fill="#975a16">→ Phiếu đề xuất (không lưu bài vào kho)</text>
+  </g>
+  <g>
+    <rect x="380" y="88" width="295" height="114" rx="10" fill="#ebf4ff" stroke="#1f4e78" stroke-width="1.5"/>
+    <text x="396" y="114" font-size="15.5" font-weight="700" fill="#1f4e78">2. Thẩm định &amp; Duyệt từ khóa</text>
+    <text x="396" y="136" font-size="13.5" fill="#2d3748">Ban Nghiên cứu VPHA</text>
+    <text x="396" y="156" font-size="13.5" fill="#2d3748">Đo tỷ lệ bài liên quan trước khi duyệt</text>
+    <text x="396" y="176" font-size="13" font-weight="600" fill="#2b6cb0">→ Xếp vào 4 nhóm cố định (giữ 18 tháng)</text>
+  </g>
+  <line x1="317" y1="145" x2="374" y2="145" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Track 1 note badge -->
+  <rect x="705" y="96" width="303" height="96" rx="10" fill="#f7fafc" stroke="#cbd5e0" stroke-dasharray="4 3"/>
+  <text x="720" y="120" font-size="13.5" font-weight="700" fill="#1f4e78">Nguyên tắc hai danh sách (Track 1 + 2)</text>
+  <text x="720" y="142" font-size="12.5" fill="#4a5568">• Track 1: 20 từ khóa gốc giữ cố định 18 tháng</text>
+  <text x="720" y="160" font-size="12.5" fill="#4a5568">• Track 2: Tiếng lóng mới bổ sung hằng tuần</text>
+  <text x="720" y="178" font-size="12.5" fill="#4a5568">→ So sánh dọc ITS không bị gãy chuỗi</text>
+
+  <!-- Row B: Automated Pipeline -->
+  <text x="32" y="252" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#4a5568">B. THU THẬP, SÀNG LỌC &amp; ĐO LƯỜNG (HỆ THỐNG TỰ VẬN HÀNH HẰNG ĐÊM)</text>
+  <g>
+    <rect x="32" y="264" width="218" height="122" rx="10" fill="#e6fffa" stroke="#2c7a7b" stroke-width="1.5"/>
+    <text x="46" y="290" font-size="15.5" font-weight="700" fill="#234e52">3. Phát hiện bài mới</text>
+    <text x="46" y="312" font-size="13.5" fill="#2d3748">Apify · Chạy hằng đêm</text>
+    <text x="46" y="332" font-size="13.5" fill="#2d3748">Luồng DISCOVERY</text>
+    <text x="46" y="352" font-size="13" font-weight="600" fill="#285e61">→ Bài mới + lần đo Ngày 0</text>
+    <text x="46" y="370" font-size="12" fill="#4a5568">(Ẩn danh tác giả SHA256)</text>
+  </g>
+  <g>
+    <rect x="282" y="264" width="222" height="122" rx="10" fill="#fff5f7" stroke="#b83280" stroke-width="1.5"/>
+    <text x="296" y="290" font-size="15.5" font-weight="700" fill="#702459">4. Sàng lọc 3 tầng</text>
+    <text x="296" y="312" font-size="13.5" fill="#2d3748">Quy tắc → AI → Người</text>
+    <text x="296" y="332" font-size="13.5" fill="#2d3748">Hoàn tất trong 24 giờ</text>
+    <text x="296" y="352" font-size="13" font-weight="600" fill="#97266d">→ Liên quan / Chưa rõ / Loại</text>
+    <text x="296" y="370" font-size="12" fill="#4a5568">(Che SĐT, link, tài khoản trước AI)</text>
+  </g>
+  <g>
+    <rect x="536" y="264" width="224" height="122" rx="10" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5"/>
+    <text x="550" y="290" font-size="15.5" font-weight="700" fill="#2a4365">5. Đo biến động</text>
+    <text x="550" y="312" font-size="13.5" fill="#2d3748">Social Fetch · Lịch bậc thang</text>
+    <text x="550" y="332" font-size="13.5" fill="#2d3748">Luồng MEASURE (N3/7/14/30)</text>
+    <text x="550" y="352" font-size="13" font-weight="600" fill="#2b6cb0">→ Chuỗi số liệu không ghi đè</text>
+    <text x="550" y="370" font-size="12" fill="#4a5568">(Ghi nhận cả ngày bài biến mất)</text>
+  </g>
+  <g>
+    <rect x="792" y="264" width="216" height="122" rx="10" fill="#edf2f7" stroke="#1f4e78" stroke-width="2"/>
+    <text x="806" y="290" font-size="15.5" font-weight="700" fill="#1f4e78">7. Tổng hợp &amp; Đầu ra</text>
+    <text x="806" y="312" font-size="13.5" fill="#2d3748">• Dashboard 6 câu hỏi</text>
+    <text x="806" y="332" font-size="13.5" fill="#2d3748">• Dữ liệu phẳng (R/Stata)</text>
+    <text x="806" y="352" font-size="13.5" fill="#2d3748">• Bản tin / Cảnh báo VADP</text>
+    <text x="806" y="370" font-size="12" font-weight="600" fill="#1f4e78">(100% người duyệt chuyển tuyến)</text>
+  </g>
+
+  <!-- Arrows Row B -->
+  <line x1="250" y1="325" x2="276" y2="325" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="504" y1="325" x2="530" y2="325" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="760" y1="325" x2="786" y2="325" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- From Keyword Approval down to Discovery -->
+  <path d="M527 202 L527 230 L141 230 L141 258" fill="none" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="152" y="224" font-size="12.5" font-weight="600" fill="#1f4e78">Danh mục từ khóa đã duyệt</text>
+
+  <!-- Irrelevant stop note -->
+  <text x="286" y="406" font-size="12.5" font-weight="600" fill="#97266d">Bài không liên quan → giữ để kiểm chứng AI, KHÔNG đo tiếp (giảm ~30% chi phí)</text>
+
+  <!-- Row C: Independent Trend -->
+  <text x="32" y="446" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#4a5568">C. CHỈ SỐ ĐỐI CHIẾU ĐỘC LẬP &amp; LƯU TRỮ TUÂN THỦ</text>
+  <g>
+    <rect x="32" y="458" width="472" height="96" rx="10" fill="#f7fafc" stroke="#1f4e78" stroke-width="1.2"/>
+    <text x="48" y="484" font-size="14.5" font-weight="700" fill="#1f4e78">Lưu trữ tuân thủ trong nước &amp; Đào tạo (NAS VPHA)</text>
+    <text x="48" y="505" font-size="13" fill="#2d3748">• Đồng bộ dữ liệu có khả năng liên kết về NAS Synology DS923+ (NĐ 13/2023)</text>
+    <text x="48" y="525" font-size="13" fill="#2d3748">• Vận hành LMS (WordPress + Tutor LMS + H5P) cập nhật tiếng lóng &amp; đào tạo CME</text>
+    <text x="48" y="544" font-size="12" fill="#4a5568">Chú giải luồng: DISCOVERY, MEASURE và TREND đều ghi nhật ký lỗi và chi phí thực riêng biệt.</text>
+  </g>
+  <g>
+    <rect x="536" y="458" width="224" height="96" rx="10" fill="#faf5ff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="550" y="484" font-size="15.5" font-weight="700" fill="#44337a">6. Nhiệt kế từ khóa</text>
+    <text x="550" y="505" font-size="13.5" fill="#2d3748">Social Fetch · Hằng tuần</text>
+    <text x="550" y="525" font-size="13.5" fill="#2d3748">TikTok Việt Nam (TREND)</text>
+    <text x="550" y="544" font-size="12" font-weight="600" fill="#553c9a">→ Đối chiếu độc lập với mẫu bài</text>
+  </g>
+  <path d="M760 506 L900 506 L900 392" fill="none" stroke="#1f4e78" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M675 190 L690 190 L690 422 L648 422 L648 452" fill="none" stroke="#718096" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-muted)"/>
+</svg>
